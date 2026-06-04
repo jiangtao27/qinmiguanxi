@@ -1,0 +1,1840 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>亲密关系 - 罗兰·米勒 | 深度读书笔记</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        serif: ['Noto Serif SC', 'serif'],
+        sans: ['Noto Sans SC', 'sans-serif'],
+      },
+      colors: {
+        primary: '#1e3a5f',
+        accent: '#c8956c',
+        warm: '#faf8f5',
+        soft: '#f0ebe3',
+        deep: '#2d3748',
+      }
+    }
+  }
+}
+</script>
+<style>
+* { scroll-behavior: smooth; }
+body { font-family: 'Noto Sans SC', sans-serif; background: #faf8f5; overflow-x: hidden; }
+.card-hover { transition: all 0.3s ease; }
+.card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -12px rgba(30,58,95,0.12); }
+.text-gradient { background: linear-gradient(135deg, #1e3a5f 0%, #c8956c 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.reveal { opacity: 0; transform: translateY(24px); transition: all 0.7s ease-out; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.5s ease-out; }
+.accordion-content.active { max-height: 2000px; }
+.attachment-card { border-left: 4px solid transparent; transition: all 0.3s; }
+.attachment-card.secure { border-left-color: #48bb78; }
+.attachment-card.anxious { border-left-color: #ed8936; }
+.attachment-card.avoidant { border-left-color: #4299e1; }
+.attachment-card.fearful { border-left-color: #9f7aea; }
+.nav-blur { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #faf8f5; }
+::-webkit-scrollbar-thumb { background: #c8956c; border-radius: 3px; }
+.hero-bg { background: linear-gradient(135deg, #faf8f5 0%, #f5f0e8 50%, #faf8f5 100%); }
+.book-flat { background: linear-gradient(135deg, #1e3a5f 0%, #2a4a73 100%); box-shadow: 0 20px 60px -10px rgba(30,58,95,0.3); }
+.chapter-tag { transition: all 0.3s; }
+.chapter-tag:hover { border-color: #1e3a5f; }
+.highlight-box { background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border-left: 4px solid #f59e0b; }
+.quote-box { background: #f8fafc; border-left: 4px solid #1e3a5f; }
+</style>
+</head>
+<body class="bg-warm text-deep antialiased">
+
+<nav class="fixed top-0 w-full z-50 nav-blur bg-white/80 border-b border-gray-100">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-serif font-bold text-lg">亲</div>
+      <span class="font-serif text-xl font-semibold text-primary">亲密关系</span>
+    </div>
+    <div class="hidden md:flex gap-8 text-sm font-medium text-gray-600">
+      <a href="#overview" class="hover:text-primary transition-colors">概览</a>
+      <a href="#attachment" class="hover:text-primary transition-colors">依恋类型</a>
+      <a href="#chapters" class="hover:text-primary transition-colors">核心章节</a>
+      <a href="#insights" class="hover:text-primary transition-colors">实用洞察</a>
+      <a href="#test" class="hover:text-primary transition-colors">自测工具</a>
+    </div>
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="w-10 h-10 rounded-full bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-all">
+      <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+    </button>
+  </div>
+</nav>
+
+<section class="hero-bg pt-28 pb-20 md:pt-32 md:pb-28">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-primary"></span>
+          罗兰·米勒 经典著作
+        </div>
+        <h1 class="font-serif text-5xl md:text-6xl font-bold leading-tight">
+          <span class="text-primary">亲密</span>
+          <span class="text-gradient">关系</span>
+        </h1>
+        <p class="text-lg text-gray-600 leading-relaxed max-w-lg">
+          一本让你看懂爱情、友情、亲情的科学说明书。全书600多页，引用2000多篇研究文献，涵盖社会心理学、进化心理学、神经科学等多学科成果，是心理学界公认最权威的亲密关系教科书。
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#chapters" class="inline-block px-8 py-4 bg-primary text-white rounded-full font-medium hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+            开始阅读
+          </a>
+          <a href="#test" class="inline-block px-8 py-4 border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all">
+            依恋类型测试
+          </a>
+        </div>
+        <div class="flex items-center gap-6 text-sm text-gray-500 pt-2">
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <span>豆瓣评分 9.3</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            <span>第8版 最新修订</span>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <div class="book-flat relative w-64 h-[400px] rounded-lg flex flex-col items-center justify-center text-white p-8">
+          <div class="absolute left-0 top-0 bottom-0 w-3 bg-black/20 rounded-l-lg"></div>
+          <div class="absolute left-3 top-4 bottom-4 w-0.5 bg-white/20"></div>
+          <div class="text-center space-y-4">
+            <div class="text-accent text-sm tracking-widest uppercase font-medium">Intimate Relationships</div>
+            <h2 class="font-serif text-3xl font-bold leading-tight">亲密关系</h2>
+            <div class="w-12 h-0.5 bg-accent mx-auto"></div>
+            <p class="text-white/80 text-sm">罗兰·米勒 · 丹尼尔·珀尔曼</p>
+            <div class="mt-6 text-xs text-white/60">人民邮电出版社 · 第8版</div>
+          </div>
+          <div class="absolute -bottom-4 -right-4 w-20 h-20 bg-accent rounded-full flex items-center justify-center text-white font-bold text-lg shadow-lg">
+            9.3
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="overview" class="py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid md:grid-cols-3 gap-8 mb-16">
+      <div class="reveal">
+        <div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+        </div>
+        <h3 class="font-serif text-xl font-bold text-primary mb-3">科学严谨</h3>
+        <p class="text-gray-600 leading-relaxed">基于大量实证研究，不是情感鸡汤。每个结论都有数据支撑，让你看清关系的真相。书中引用了超过2000篇学术论文，涵盖社会心理学、进化心理学、神经科学等多学科成果。</p>
+      </div>
+      <div class="reveal">
+        <div class="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        </div>
+        <h3 class="font-serif text-xl font-bold text-primary mb-3">贴近生活</h3>
+        <p class="text-gray-600 leading-relaxed">从约会到婚姻，从争吵到和解。书中案例就像发生在你身边，读完就能用。米勒教授用30年时间持续更新这本书，每一版都融入了最新的研究发现和社会变迁。</p>
+      </div>
+      <div class="reveal">
+        <div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-5">
+          <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="font-serif text-xl font-bold text-primary mb-3">实用工具</h3>
+        <p class="text-gray-600 leading-relaxed">依恋类型测试、沟通技巧清单、冲突解决步骤、关系满意度评估量表。不只是知道，更是做到。书中还附有大量自我评估问卷，帮助你量化自己的关系状态。</p>
+      </div>
+    </div>
+    <div class="bg-white rounded-3xl p-8 md:p-12 shadow-lg shadow-primary/5 border border-gray-100 reveal">
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div><div class="text-4xl font-bold text-gradient mb-2">600+</div><div class="text-gray-500 text-sm">页深度内容</div></div>
+        <div><div class="text-4xl font-bold text-gradient mb-2">14</div><div class="text-gray-500 text-sm">个核心章节</div></div>
+        <div><div class="text-4xl font-bold text-gradient mb-2">2000+</div><div class="text-gray-500 text-sm">篇文献引用</div></div>
+        <div><div class="text-4xl font-bold text-gradient mb-2">30年</div><div class="text-gray-500 text-sm">持续更新迭代</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="attachment" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14 reveal">
+      <span class="inline-block px-4 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4">核心框架</span>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold text-primary mb-4">四种依恋类型</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">理解自己和他人的情感操作系统，是经营好一切关系的前提。这个概念由英国心理学家约翰·鲍尔比在20世纪60年代提出，最初用于研究婴儿与母亲的分离焦虑，后来被扩展到成人亲密关系领域。</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="attachment-card secure bg-green-50 rounded-2xl p-8 card-hover cursor-pointer" onclick="toggleDetail('secure')">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full bg-green-100 flex items-center justify-center text-2xl">&#128522;</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">安全型</h3>
+              <span class="text-sm text-green-600 font-medium">约占人群的 50-60%</span>
+            </div>
+          </div>
+          <svg id="secure-arrow" class="w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <p class="text-gray-600">信任他人，也信任自己。既能亲密，也能独立。情绪稳定，是关系中最理想的依恋模式。</p>
+        <div id="secure-detail" class="accordion-content">
+          <div class="pt-5 space-y-4 text-sm text-gray-600 border-t border-green-200 mt-4">
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-green-700 mb-2">日常表现</p>
+              <p>不担心被抛弃，也不害怕亲密。伴侣不回消息时，会想TA在忙而不是TA不爱我了。能够自然地表达爱意和关心，不会过度解读对方的冷淡信号。在关系中感到舒适和自在，不会因为独处而感到焦虑。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-green-700 mb-2">恋爱模式</p>
+              <p>能表达需求，也能回应对方。冲突时倾向于解决问题而非逃避或攻击。研究发现，安全型伴侣的关系满意度最高，分手率最低。他们能够在冲突中保持冷静，专注于问题本身而非攻击对方人格。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-green-700 mb-2">形成原因</p>
+              <p>通常童年时期得到了父母稳定、可预期的关爱。父母在他们需要时出现，在他们探索世界时给予空间。这种早期的安全基地体验，让他们内化了一种信念：世界是安全的，他人是可以信赖的。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-green-700 mb-2">成长建议</p>
+              <p>你已经很棒了，继续做自己。可以帮助伴侣建立安全感。如果你和安全型的人在一起，关系会非常稳定；如果你和焦虑型或回避型的人在一起，你的稳定感可以帮助他们逐渐变得更安全。</p>
+            </div>
+            <div class="highlight-box rounded-xl p-4">
+              <p class="text-sm"><strong>关键数据：</strong>安全型依恋者的婚姻满意度比非安全型高出约40%，离婚率仅为非安全型的一半。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="attachment-card anxious bg-orange-50 rounded-2xl p-8 card-hover cursor-pointer" onclick="toggleDetail('anxious')">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full bg-orange-100 flex items-center justify-center text-2xl">&#128552;</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">焦虑型</h3>
+              <span class="text-sm text-orange-600 font-medium">约占人群的 20-25%</span>
+            </div>
+          </div>
+          <svg id="anxious-arrow" class="w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <p class="text-gray-600">渴望亲密，但害怕失去。容易想太多，需要反复确认被爱。对关系中的任何风吹草动都高度敏感。</p>
+        <div id="anxious-detail" class="accordion-content">
+          <div class="pt-5 space-y-4 text-sm text-gray-600 border-t border-orange-200 mt-4">
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-orange-700 mb-2">日常表现</p>
+              <p>手机一响立刻查看，对方半天不回就焦虑。容易过度解读冷淡信号。可能会反复检查对方的社交媒体动态，寻找TA还爱自己的证据。独处时会感到强烈的不安，需要通过联系伴侣来缓解焦虑。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-orange-700 mb-2">恋爱模式</p>
+              <p>需要大量陪伴和回应。冷战对你来说是酷刑，会忍不住作来引起注意。研究表明，焦虑型依恋者在关系中表现出更高的嫉妒水平，更容易产生怀疑和不信任。他们常常通过过度付出或过度索求来测试伴侣的忠诚度。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-orange-700 mb-2">形成原因</p>
+              <p>通常童年时期父母的回应不稳定——有时热情，有时冷漠。孩子无法预测父母何时会出现，因此发展出一种高度警觉的依恋系统，时刻监控照顾者的行踪和情绪状态。这种早期的不安全感被带入成年后的亲密关系。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-orange-700 mb-2">成长建议</p>
+              <p>1) 学会自我安抚，不要把所有情感需求都压在伴侣身上。可以尝试正念冥想、写日记、运动等方式调节情绪。2) 培养独立兴趣爱好，建立自己的社交圈。3) 直接表达需求，而非作或试探。4) 选择安全型伴侣会更适合你的成长。</p>
+            </div>
+            <div class="highlight-box rounded-xl p-4">
+              <p class="text-sm"><strong>关键数据：</strong>焦虑型依恋者在关系中的皮质醇（压力激素）水平比安全型高出约30%，长期处于慢性应激状态。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="attachment-card avoidant bg-blue-50 rounded-2xl p-8 card-hover cursor-pointer" onclick="toggleDetail('avoidant')">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center text-2xl">&#128524;</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">回避型</h3>
+              <span class="text-sm text-blue-600 font-medium">约占人群的 20-25%</span>
+            </div>
+          </div>
+          <svg id="avoidant-arrow" class="w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <p class="text-gray-600">重视独立，回避亲密。太近会觉得窒息，习惯独自消化情绪。对依赖他人有本能的抗拒。</p>
+        <div id="avoidant-detail" class="accordion-content">
+          <div class="pt-5 space-y-4 text-sm text-gray-600 border-t border-blue-200 mt-4">
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-blue-700 mb-2">日常表现</p>
+              <p>对方太热情反而想逃。不喜欢报备行踪，觉得各自安好最好。可能会刻意保持情感距离，避免深入交流。当伴侣表达强烈情感需求时，会感到不适甚至厌烦。习惯用工作、爱好或社交活动来填满时间，避免面对关系中的情感议题。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-blue-700 mb-2">恋爱模式</p>
+              <p>很难完全信任对方。承诺让你有压力，吵架时第一反应是消失。研究发现，回避型依恋者在关系中的亲密程度较低，更倾向于将关系保持在表面层面。他们常常用理性分析来替代情感表达，让人觉得冷漠或疏离。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-blue-700 mb-2">形成原因</p>
+              <p>通常童年时期父母的回应是拒绝或冷漠的。孩子学会了不向他人寻求安慰，因为这样做只会被拒绝。因此他们发展出一种自我依赖的策略：压抑情感需求，强调独立和自给自足。这种策略在童年是适应性的，但在成年亲密关系中却成为障碍。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-blue-700 mb-2">成长建议</p>
+              <p>1) 试着相信依赖不等于软弱。依赖是人类的基本需求，承认这一点并不丢人。2) 小步尝试向信任的人表达脆弱，你会发现关系反而更稳固。3) 区分健康亲密和失去自我。亲密不等于放弃独立。4) 给伴侣一些情感回应，哪怕只是简单的我在。</p>
+            </div>
+            <div class="highlight-box rounded-xl p-4">
+              <p class="text-sm"><strong>关键数据：</strong>回避型依恋者在关系中的催产素（亲密激素）水平较低，大脑对亲密信号的敏感度也低于安全型。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="attachment-card fearful bg-purple-50 rounded-2xl p-8 card-hover cursor-pointer" onclick="toggleDetail('fearful')">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full bg-purple-100 flex items-center justify-center text-2xl">&#128565;</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">恐惧型</h3>
+              <span class="text-sm text-purple-600 font-medium">约占人群的 5-10%</span>
+            </div>
+          </div>
+          <svg id="fearful-arrow" class="w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <p class="text-gray-600">既渴望又恐惧。想要爱，但怕被伤害，内心矛盾拉扯。是最不稳定的依恋模式。</p>
+        <div id="fearful-detail" class="accordion-content">
+          <div class="pt-5 space-y-4 text-sm text-gray-600 border-t border-purple-200 mt-4">
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-purple-700 mb-2">日常表现</p>
+              <p>对方靠近时想逃，对方远离时又焦虑。情绪起伏大，自己也搞不懂自己。可能在一天之内从极度热情到极度冷漠，让伴侣完全摸不着头脑。他们的行为模式常常让关系陷入混乱和不可预测的状态。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-purple-700 mb-2">恋爱模式</p>
+              <p>容易陷入推拉模式。热情时很黏，冷淡时很绝，让伴侣摸不着头脑。研究发现，恐惧型依恋者在关系中的暴力倾向（包括言语暴力和肢体暴力）最高，因为他们的情绪调节能力最弱。他们同时具有高焦虑和高回避的特征，内心冲突最为激烈。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-purple-700 mb-2">形成原因</p>
+              <p>通常童年时期经历了创伤性的照顾经历，如虐待、忽视或父母的精神疾病。孩子既渴望得到关爱，又害怕接近照顾者会招致伤害。这种矛盾的体验被带入成年后的关系，导致他们既渴望亲密又恐惧亲密。</p>
+            </div>
+            <div class="bg-white rounded-xl p-4">
+              <p class="font-bold text-purple-700 mb-2">成长建议</p>
+              <p>1) 强烈建议寻求专业心理咨询。恐惧型依恋往往与未处理的创伤有关，需要专业的帮助。2) 先建立自我安全感，再进入深度关系。3) 学习情绪调节技巧，如深呼吸、grounding技术等。4) 避免在情绪波动时做重大关系决定。</p>
+            </div>
+            <div class="highlight-box rounded-xl p-4">
+              <p class="text-sm"><strong>关键数据：</strong>恐惧型依恋者在亲密关系中的冲突频率是安全型的3倍以上，关系持续时间最短。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 bg-white rounded-2xl p-8 shadow-sm border border-gray-100 reveal">
+      <h3 class="font-serif text-xl font-bold text-primary mb-4">依恋类型可以改变吗？</h3>
+      <div class="grid md:grid-cols-2 gap-6 text-sm text-gray-600">
+        <div>
+          <p class="mb-3"><strong class="text-primary">答案是：可以，但需要时间和努力。</strong></p>
+          <p>依恋类型不是基因决定的命运，而是早期经验塑造的心理模式。大脑具有神经可塑性，新的关系经验可以重塑我们的依恋系统。</p>
+        </div>
+        <div>
+          <p class="mb-2"><strong>三种改变途径：</strong></p>
+          <ul class="space-y-1">
+            <li>1. 与安全型伴侣建立长期关系（最有效的自然途径）</li>
+            <li>2. 心理咨询（特别是依恋取向的治疗）</li>
+            <li>3. 自我觉察和主动练习新的行为模式</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="chapters" class="py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14 reveal">
+      <span class="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">内容导航</span>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold text-primary mb-4">全书核心脉络</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">从相识到相守，从激情到承诺，一本书讲透关系的全生命周期。以下是书中最重要的8个章节深度解读。</p>
+    </div>
+    <div class="space-y-4">
+
+      <!-- 第1章 关系的要素 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">01</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">关系的要素</h3>
+              <p class="text-gray-500 text-sm mt-1">什么是亲密关系？为什么我们需要它？</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <p class="text-gray-600 font-medium">亲密关系区别于普通关系的三个核心特征：</p>
+                <div class="space-y-3">
+                  <div class="bg-soft rounded-xl p-4">
+                    <div class="flex items-center gap-2 mb-1">
+                      <span class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center text-xs font-bold text-primary">1</span>
+                      <span class="font-bold text-gray-800">了解（Knowledge）</span>
+                    </div>
+                    <p class="text-sm text-gray-600">彼此知道对方的秘密、脆弱和真实想法。在亲密关系中，你会分享那些不会告诉普通朋友的事情——童年的创伤、最深的恐惧、最隐秘的梦想。这种深度的了解是亲密关系的基础。米勒指出，了解的程度越深，关系的亲密感就越强。</p>
+                  </div>
+                  <div class="bg-soft rounded-xl p-4">
+                    <div class="flex items-center gap-2 mb-1">
+                      <span class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center text-xs font-bold text-primary">2</span>
+                      <span class="font-bold text-gray-800">关心（Caring）</span>
+                    </div>
+                    <p class="text-sm text-gray-600">对对方的福祉有真诚的投入。当伴侣成功时你真心高兴，当伴侣痛苦时你感同身受。这种关心不是出于义务，而是发自内心的在乎。米勒强调，关心是亲密关系中最核心的情感成分，它让关系超越了单纯的利益交换。</p>
+                  </div>
+                  <div class="bg-soft rounded-xl p-4">
+                    <div class="flex items-center gap-2 mb-1">
+                      <span class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center text-xs font-bold text-primary">3</span>
+                      <span class="font-bold text-gray-800">相互依赖（Interdependence）</span>
+                    </div>
+                    <p class="text-sm text-gray-600">彼此需要，彼此影响。你们的日常生活、情绪状态、重大决策都紧密交织。分开时会想念，在一起时会因为对方的存在而感到安心。米勒将相互依赖定义为亲密关系的操作性定义——两个人的生活轨迹相互影响的程度越高，关系就越亲密。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="bg-primary/5 rounded-xl p-5">
+                  <p class="text-sm text-gray-600 italic mb-3">人类天生需要归属感。缺乏亲密关系的人，身心健康状况普遍更差，寿命更短。</p>
+                  <p class="text-xs text-gray-500">—— 这一结论来自哈佛大学长达85年的格兰特研究（Grant Study），追踪了724名男性从青少年到老年的整个人生。研究发现，良好的人际关系是预测人生幸福度的最强因素，其重要性超过了财富、名望和智商。</p>
+                </div>
+                <div class="highlight-box rounded-xl p-4">
+                  <p class="text-sm font-bold text-gray-800 mb-2">为什么我们需要亲密关系？</p>
+                  <p class="text-sm text-gray-600">进化心理学认为，亲密关系是人类生存和繁衍的适应机制。在原始社会，结成紧密关系的个体更有可能生存下来并传递基因。因此，我们的大脑被设计成对社交排斥极度敏感——被排斥的痛苦和生理疼痛激活的是同一脑区（前扣带回皮层）。</p>
+                </div>
+                <div class="bg-soft rounded-xl p-4">
+                  <p class="text-sm font-bold text-gray-800 mb-2">亲密关系的健康指标</p>
+                  <ul class="text-sm text-gray-600 space-y-1">
+                    <li>• 关系满意度：你对这段关系整体有多满意？</li>
+                    <li>• 承诺水平：你愿意为这段关系付出多少？</li>
+                    <li>• 替代质量：离开这段关系你能找到更好的吗？</li>
+                    <li>• 投资规模：你已经在这段关系中投入了多少？</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2">米勒在书中特别强调：亲密关系不仅限于爱情关系。友谊、亲情、甚至与宠物的深厚情感，都可以是亲密关系。关键在于是否具备了解、关心和相互依赖这三个特征。</p>
+              <p class="text-sm text-gray-600">此外，米勒区分了亲密关系的两个维度：亲密（closeness）和承诺（commitment）。亲密是情感上的亲近感，承诺是维持关系的意愿。一段关系可以高亲密低承诺（如热恋期），也可以低亲密高承诺（如长期婚姻中的倦怠期）。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第2章 研究方法 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">02</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">研究方法</h3>
+              <p class="text-gray-500 text-sm mt-1">心理学家怎么研究爱情？数据从哪来？</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <p class="text-gray-600">书中引用的研究主要来自三类数据，每种方法各有优劣，互补使用才能得出可靠结论。米勒在书中详细介绍了这些方法的具体操作和局限性，帮助读者理解科学研究的严谨性。</p>
+            <div class="grid md:grid-cols-3 gap-4">
+              <div class="bg-soft rounded-xl p-5">
+                <div class="text-3xl mb-3 text-center">&#128202;</div>
+                <div class="font-bold text-gray-800 mb-2 text-center">问卷调查</div>
+                <p class="text-sm text-gray-600 mb-3">通过标准化量表收集大量样本数据，寻找普遍规律。这是亲密关系研究中最常用的方法。</p>
+                <div class="text-xs text-gray-500 space-y-1">
+                  <p><strong>优点：</strong>样本量大，结果可推广到更大人群</p>
+                  <p><strong>缺点：</strong>依赖自我报告，可能存在社会期望偏差（人们倾向于美化自己的回答）</p>
+                  <p><strong>经典量表：</strong>关系满意度量表(DAS)、爱情态度量表(LAS)、成人依恋量表(ECR)</p>
+                </div>
+              </div>
+              <div class="bg-soft rounded-xl p-5">
+                <div class="text-3xl mb-3 text-center">&#128300;</div>
+                <div class="font-bold text-gray-800 mb-2 text-center">实验研究</div>
+                <p class="text-sm text-gray-600 mb-3">在实验室中控制变量，操纵特定因素，观察因果关系。这是确定因果的最强方法。</p>
+                <div class="text-xs text-gray-500 space-y-1">
+                  <p><strong>优点：</strong>可以确定因果关系，排除混淆变量</p>
+                  <p><strong>缺点：</strong>生态效度低，实验室情境不等于真实生活</p>
+                  <p><strong>经典实验：</strong>陌生人程序(Strange Situation)、冲突讨论任务、虚拟约会实验</p>
+                </div>
+              </div>
+              <div class="bg-soft rounded-xl p-5">
+                <div class="text-3xl mb-3 text-center">&#127909;</div>
+                <div class="font-bold text-gray-800 mb-2 text-center">观察研究</div>
+                <p class="text-sm text-gray-600 mb-3">在自然情境中记录伴侣的真实互动，分析行为模式。这是理解真实关系动态的关键。</p>
+                <div class="text-xs text-gray-500 space-y-1">
+                  <p><strong>优点：</strong>生态效度高，反映真实行为而非自我报告</p>
+                  <p><strong>缺点：</strong>难以控制变量，无法确定因果关系</p>
+                  <p><strong>经典研究：</strong>戈特曼的夫妻观察实验室、家庭观察研究</p>
+                </div>
+              </div>
+            </div>
+            <div class="highlight-box rounded-xl p-5">
+              <p class="text-sm font-bold text-gray-800 mb-2">戈特曼实验室：预测离婚的准确率超过90%</p>
+              <p class="text-sm text-gray-600">心理学家约翰·戈特曼在西雅图建立了一个专门的夫妻观察实验室。他让夫妻在实验室中讨论一个冲突话题，同时记录他们的面部表情、心率、皮肤电反应和语言内容。通过分析这些微观互动，他能够以超过90%的准确率预测哪些夫妻会在未来4年内离婚。</p>
+              <p class="text-sm text-gray-600 mt-2">他的研究发现，决定婚姻成败的不是冲突的频率，而是冲突的方式。具体来说，他发现了四个关系杀手（批评、蔑视、防御、冷战），以及一个神奇的5:1比例——每发生一次消极互动，需要有五次积极互动来平衡。</p>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600">米勒在书中提醒读者：科学研究的结果是基于群体的统计规律，不一定适用于每一个个体。例如，研究发现平均而言 similarity 比 complementarity 更能预测关系成功，但这并不意味着所有相似的人都适合在一起，也不意味着互补的伴侣就一定不幸福。科学提供的是概率，而非命运。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第3章 吸引力 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">03</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">吸引力</h3>
+              <p class="text-gray-500 text-sm mt-1">我们为什么会被某些人吸引？吸引力的五大法则</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <p class="text-gray-600">吸引力不是神秘莫测的魔法，而是有规律可循的心理现象。米勒在书中系统总结了吸引力的五大法则，并提供了大量的实验证据支持。</p>
+            <div class="space-y-4">
+              <div class="flex items-start gap-4 bg-soft rounded-xl p-5">
+                <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center text-xl font-bold text-red-600 shrink-0">1</div>
+                <div>
+                  <h4 class="font-bold text-gray-800 mb-2">接近效应（Proximity）</h4>
+                  <p class="text-sm text-gray-600 mb-2">离得越近，越容易产生好感。这就是为什么办公室恋情和校园恋爱如此常见。心理学家费斯廷格（Festinger）的研究发现，大学生最要好的朋友，往往是住得最近的人——宿舍相邻的成为朋友的概率是宿舍相隔较远的4倍。</p>
+                  <p class="text-sm text-gray-600 mb-2">米勒进一步指出，接近效应不仅适用于物理距离，也适用于功能距离——你们是否经常出现在同一个生活场景中（如健身房、咖啡馆、宠物公园）。互联网时代，功能距离也扩展到了虚拟空间——你们是否经常在同一个微信群、同一个论坛出现。</p>
+                  <p class="text-xs text-gray-500"><strong>日常应用：</strong>如果你想和某人建立关系，先创造见面的机会。一起上课、一起健身、一起参加社团活动，都是很好的接近策略。</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4 bg-soft rounded-xl p-5">
+                <div class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center text-xl font-bold text-orange-600 shrink-0">2</div>
+                <div>
+                  <h4 class="font-bold text-gray-800 mb-2">相似性（Similarity）</h4>
+                  <p class="text-sm text-gray-600 mb-2">物以类聚是真的。价值观、兴趣、背景相似的人更容易走到一起。米勒在书中引用了一项经典研究：研究者让大学生参加一个舞会，在舞会前测量了他们的态度、价值观和人格特质。结果发现，舞会后愿意再次约会的人，相似性远高于随机配对。</p>
+                  <p class="text-sm text-gray-600 mb-2">更重要的是，相似性在吸引力的作用中比互补性更大。米勒明确指出：人们倾向于喜欢那些与自己态度、价值观、生活方式相似的人。这种相似性偏好是跨文化的——无论东方还是西方，人们都被相似的人吸引。</p>
+                  <p class="text-xs text-gray-500"><strong>日常应用：</strong>约会时多聊价值观和人生目标，而不是只聊兴趣爱好。三观一致比兴趣相同更能预测长期关系质量。</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4 bg-soft rounded-xl p-5">
+                <div class="w-12 h-12 rounded-full bg-yellow-100 flex items-center justify-center text-xl font-bold text-yellow-600 shrink-0">3</div>
+                <div>
+                  <h4 class="font-bold text-gray-800 mb-2">互惠性（Reciprocity）</h4>
+                  <p class="text-sm text-gray-600 mb-2">喜欢那些喜欢我们的人。单方面的热烈追求往往效果不佳。心理学家发现，当被告知某人喜欢自己时，人们对那个人的好感度会显著提升。这种效应被称为互惠规范（Norm of Reciprocity）。</p>
+                  <p class="text-sm text-gray-600 mb-2">米勒进一步解释了互惠性的机制：当别人喜欢我们时，我们会感到自己是有价值的、被认可的，这种自我价值感的提升让我们对对方产生好感。此外，互惠性还涉及一种隐性的社会契约——如果我喜欢你，你也应该喜欢我，否则这种不平衡会让我们感到不适。</p>
+                  <p class="text-xs text-gray-500"><strong>日常应用：</strong>不要一味付出而从不表达好感。适度地让对方知道你对TA的欣赏，可以激发对方的积极回应。但要注意分寸，过度的表达可能变成压力。</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4 bg-soft rounded-xl p-5">
+                <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-xl font-bold text-green-600 shrink-0">4</div>
+                <div>
+                  <h4 class="font-bold text-gray-800 mb-2">外貌吸引力（Physical Attractiveness）</h4>
+                  <p class="text-sm text-gray-600 mb-2">虽然不愿意承认，但外貌确实在吸引力中扮演着重要角色。米勒在书中引用了一项经典研究：研究者让男性被试观看一系列女性的照片，然后询问他们愿意和哪些人约会。结果发现，外貌吸引力是预测约会意愿的最强因素——即使研究者提供了关于这些女性性格、兴趣的详细信息，外貌仍然是最决定性的因素。</p>
+                  <p class="text-sm text-gray-600 mb-2">更重要的是，人们对美貌的偏好是跨文化的——无论东方还是西方，人们对美的标准有惊人的一致性。对称的脸、平均化的特征、健康的肤色，都是普遍的吸引力信号。米勒解释说，这些偏好可能源于进化机制——对称和平均化的特征暗示着良好的基因质量和健康状况。</p>
+                  <p class="text-xs text-gray-500"><strong>日常应用：</strong>保持良好的个人形象和卫生习惯，不仅是对他人的尊重，也是对自己吸引力的投资。但请记住，外貌的吸引力会随时间衰减，性格和价值观才是长期关系的基石。米勒强调，虽然外貌在初次吸引中很重要，但在长期关系中，外貌的影响力会逐渐被性格、价值观和沟通能力所取代。</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4 bg-soft rounded-xl p-5">
+                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-xl font-bold text-blue-600 shrink-0">5</div>
+                <div>
+                  <h4 class="font-bold text-gray-800 mb-2">熟悉性（Mere Exposure）</h4>
+                  <p class="text-sm text-gray-600 mb-2">反复接触会增加好感。这就是为什么广告要反复播放，为什么日久生情。心理学家扎荣茨（Zajonc）的经典实验发现，人们更喜欢那些他们见过更多次的刺激物——即使他们并没有意识到见过。</p>
+                  <p class="text-sm text-gray-600 mb-2">米勒在书中解释了这一效应的心理机制：熟悉的事物让我们感到安全和舒适，因为未知往往伴随着风险。当我们反复接触某个人时，我们的大脑会逐渐降低对这个人的警觉性，转而产生好感。这种效应甚至适用于完全中性的刺激——研究者发现，人们更喜欢那些出现频率更高的无意义音节。</p>
+                  <p class="text-xs text-gray-500"><strong>日常应用：</strong>如果你想让某人喜欢你，创造多次、短暂的接触机会，比一次长时间的接触更有效。这就是为什么一起上课、一起通勤、一起健身容易培养出感情。</p>
+                </div>
+              </div>
+            </div>
+            <div class="highlight-box rounded-xl p-5">
+              <p class="text-sm font-bold text-gray-800 mb-2">吸引力的误区：互补性真的存在吗？</p>
+              <p class="text-sm text-gray-600">很多人相信异性相吸，但米勒在书中用大量研究数据反驳了这一观点。在价值观、人格特质、生活方式等核心维度上，相似性才是吸引力的主导因素。所谓的互补性，更多体现在技能层面（如一方擅长理财，另一方擅长社交），而非性格层面。性格互补的伴侣往往冲突更多，关系稳定性更差。</p>
+              <p class="text-sm text-gray-600 mt-2">米勒特别指出，人们有时会误把相似性当作互补性。例如，一个外向的人和一个内向的人在一起，表面上看是互补，但实际上他们可能都重视深度交流、都享受安静时光——在这些核心价值观上，他们其实是相似的。</p>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>匹配假设（Matching Hypothesis）：</strong>米勒在书中介绍了这一重要理论：人们倾向于选择与自己吸引力水平相当的伴侣。虽然大家都喜欢高吸引力的人，但大多数人最终会和与自己吸引力相当的人在一起。这是因为：1) 高吸引力的人有更多选择，不太可能选择低吸引力的人；2) 追求远超自己吸引力水平的人，失败的风险很高，会损害自尊。</p>
+              <p class="text-sm text-gray-600">这一理论解释了为什么外貌差距很大的情侣往往在其他维度上存在补偿（如财富、地位、才华）。米勒强调，匹配不仅发生在外貌上，也发生在社会阶层、教育水平、价值观等多个维度。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第4章 社会认知 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">04</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">社会认知</h3>
+              <p class="text-gray-500 text-sm mt-1">我们怎么看伴侣？认知偏差如何影响关系？</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">关键概念：积极错觉（Positive Illusions）</p>
+                  <p class="text-sm text-gray-600 mb-3">幸福的伴侣往往对彼此有积极错觉——他们看到的伴侣比真实的伴侣更优秀。这种适度的美化反而是关系稳定的保护因素。</p>
+                  <p class="text-sm text-gray-600">米勒在书中引用了一项经典研究：研究者让夫妻评价自己和伴侣的特质，然后让陌生人评价这些特质。结果发现，幸福的夫妻对伴侣的评价比陌生人的评价更积极，而不幸福的夫妻对伴侣的评价比陌生人的评价更消极。这种积极错觉不是自欺欺人，而是一种有选择性的关注——关注伴侣的优点，淡化伴侣的缺点。</p>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">归因风格：决定你如何看待伴侣的行为</p>
+                  <p class="text-sm text-gray-600 mb-2"><strong>幸福伴侣的归因：</strong>把伴侣的好行为归因于内在、稳定的原因（TA爱我，所以TA为我做了这件事）；把伴侣的坏行为归因于外在、暂时的情况（TA今天工作太累了，所以态度不好）。</p>
+                  <p class="text-sm text-gray-600"><strong>不幸福伴侣的归因：</strong>正好相反。好行为被归因于外在原因（TA只是顺手做的），坏行为被归因于内在原因（TA根本不在乎我）。</p>
+                  <p class="text-sm text-gray-600 mt-2">米勒强调，归因风格是预测关系满意度的独立因素——即使伴侣的行为完全相同，不同的归因方式会导致完全不同的关系体验。</p>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="highlight-box rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">四种认知偏差正在破坏你的关系</p>
+                  <div class="space-y-3 text-sm text-gray-600">
+                    <div>
+                      <p class="font-bold text-gray-800">1. 首因效应（Primacy Effect）</p>
+                      <p>第一印象难以改变。如果你对伴侣的第一印象是负面的，后续即使看到正面行为，也可能被解释为偶然或别有用心。米勒建议，在关系初期建立良好的第一印象非常重要，因为后续的所有信息都会被这个第一印象过滤。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold text-gray-800">2. 证实偏差（Confirmation Bias）</p>
+                      <p>一旦形成了某种看法，就会选择性地关注支持这种看法的证据，忽略相反的证据。如果你认为伴侣自私，你会只记住TA自私的时刻，忽略TA无私的行为。米勒指出，这种偏差在关系中非常普遍，且极具破坏性。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold text-gray-800">3. 自我服务偏差（Self-Serving Bias）</p>
+                      <p>把关系中的成功归因于自己，把失败归因于伴侣。这种偏差会积累怨恨，破坏关系的公平感。米勒的研究发现，自我服务偏差在冲突中尤为明显——双方都倾向于认为自己是受害者，对方是加害者。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold text-gray-800">4. 过度概括（Overgeneralization）</p>
+                      <p>因为一次争吵就得出TA永远不改的结论，因为一次冷淡就得出TA不爱我的结论。这种以偏概全的思维模式会加速关系的恶化。米勒建议，用具体事件代替全局评价——不要说你总是，而要说这一次。</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bg-primary/5 rounded-xl p-5">
+              <p class="text-sm font-bold text-primary mb-2">如何改变消极的认知模式？</p>
+              <div class="grid md:grid-cols-3 gap-4 text-sm text-gray-600">
+                <div>
+                  <p class="font-bold text-gray-800 mb-1">1. 记录积极事件</p>
+                  <p>每天记录伴侣做的三件好事，坚持两周，你的认知偏差会显著改善。米勒引用了一项研究：让不幸福夫妻每天记录伴侣的积极行为，一个月后他们的关系满意度显著提升。</p>
+                </div>
+                <div>
+                  <p class="font-bold text-gray-800 mb-1">2. 寻找替代解释</p>
+                  <p>当伴侣做了让你不开心的事时，尝试想出至少三个可能的解释，而不是立即跳到最坏的结论。米勒称之为重新归因训练，是认知行为疗法在关系中的应用。</p>
+                </div>
+                <div>
+                  <p class="font-bold text-gray-800 mb-1">3. 定期关系回顾</p>
+                  <p>每月和伴侣一起回顾关系中的亮点和进步，强化积极认知。米勒建议设立关系仪式，如每周一次的感恩对话，专门表达对对方的欣赏。</p>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>记忆偏差：</strong>米勒在书中还讨论了记忆对关系的影响。研究发现，人们对关系事件的记忆并不是客观的录像，而是会根据当前的关系满意度进行重构。幸福的夫妻会美化过去的记忆，不幸福的夫妻会丑化过去的记忆。这意味着，改善当前的关系满意度，甚至可以改变你对过去的记忆。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第5章 沟通 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">05</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">沟通</h3>
+              <p class="text-gray-500 text-sm mt-1">怎么说，比说什么更重要。戈特曼的四大杀手 vs 建设性沟通</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="bg-red-50 rounded-xl p-6 border border-red-100">
+                <h4 class="font-bold text-red-700 mb-4 flex items-center gap-2">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                  四大关系杀手（戈特曼发现）
+                </h4>
+                <div class="space-y-4 text-sm text-gray-600">
+                  <div>
+                    <p class="font-bold text-red-600 mb-1">1. 批评（Criticism）</p>
+                    <p>攻击人格而非行为。例如：你总是这么自私（批评） vs 我希望你能考虑一下我的感受（表达需求）。批评让伴侣感到被否定，从而启动防御机制。米勒指出，批评和抱怨的区别在于：抱怨针对具体行为，批评针对人格特质。</p>
+                  </div>
+                  <div>
+                    <p class="font-bold text-red-600 mb-1">2. 蔑视（Contempt）</p>
+                    <p>翻白眼、讽刺、看不起、嘲笑。这是四大杀手中最具破坏力的一种。蔑视传达的信息是：你比我低级，你不值得尊重。研究表明，蔑视是预测离婚的最强指标。米勒强调，一旦蔑视进入关系，修复的难度会大幅增加。</p>
+                  </div>
+                  <div>
+                    <p class="font-bold text-red-600 mb-1">3. 防御（Defensiveness）</p>
+                    <p>推卸责任、找借口、反咬一口。例如：这不是我的错，是你先开始的。防御的本质是拒绝承担责任，它让冲突无法得到解决。米勒指出，防御是对批评的自然反应，但它会让冲突升级而非化解。</p>
+                  </div>
+                  <div>
+                    <p class="font-bold text-red-600 mb-1">4. 冷战（Stonewalling）</p>
+                    <p>拒绝沟通、转身离开、沉默以对。当一方感到被攻击时，可能会选择完全退出互动。冷战让问题悬而未决，积累更多的怨恨。米勒的研究发现，冷战时的心率会显著升高，表明身体进入了战斗或逃跑模式。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-green-50 rounded-xl p-6 border border-green-100">
+                <h4 class="font-bold text-green-700 mb-4 flex items-center gap-2">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                  建设性沟通技巧
+                </h4>
+                <div class="space-y-4 text-sm text-gray-600">
+                  <div>
+                    <p class="font-bold text-green-600 mb-1">1. 用我开头（I-Statements）</p>
+                    <p>我觉得有点失落，因为今晚你没有提前告诉我你会晚回家 vs 你总是这么不靠谱，从来不考虑我的感受。前者表达的是自己的感受，后者是对对方的攻击。米勒强调，我开头的表达能降低对方的防御反应，让沟通更顺畅。</p>
+                  </div>
+                  <div>
+                    <p class="font-bold text-green-600 mb-1">2. 描述事实，不评判</p>
+                    <p>这周你有三天晚上十一点以后才回家 vs 你根本不在乎这个家。描述事实让对方无法反驳，评判则会让对方进入防御状态。米勒建议，在表达不满时，先描述观察到的具体行为，再表达自己的感受。</p>
+                  </div>
+                  <div>
+                    <p class="font-bold text-green-600 mb-1">3. 明确表达需求</p>
+                    <p>我希望每周至少有三个晚上我们能一起吃晚饭 vs 你能不能多陪陪我。明确的需求更容易被满足，模糊的要求让对方不知道怎么做。米勒指出，很多冲突的根源不是对方不愿意满足需求，而是对方根本不知道你的需求是什么。</p>
+                  </div>
+                  <div>
+                    <p class="font-bold text-green-600 mb-1">4. 积极倾听（Active Listening）</p>
+                    <p>复述对方的观点，确认理解。例如：你的意思是，你觉得我最近在忽视你，对吗？这种复述让对方感到被理解和尊重。米勒在书中详细介绍了积极倾听的步骤：倾听、复述、确认、回应。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="highlight-box rounded-xl p-5">
+              <p class="text-sm font-bold text-gray-800 mb-2">戈特曼的5:1法则</p>
+              <p class="text-sm text-gray-600">研究发现，幸福的伴侣在互动中，积极互动（微笑、赞美、肢体接触、幽默）与消极互动（批评、蔑视、防御、冷战）的比例大约是5:1。也就是说，每发生一次消极互动，需要有五次积极互动来平衡。当这个比例降到1:1以下时，关系就处于危险状态了。</p>
+              <p class="text-sm text-gray-600 mt-2">米勒强调，这个比例不是要求你精确计算，而是提醒你要有意识地增加积极互动。一个小小的赞美、一个温暖的拥抱、一句关心的问候，都是在为关系的情感银行账户存款。</p>
+            </div>
+            <div class="bg-soft rounded-xl p-5">
+              <p class="text-sm font-bold text-gray-800 mb-3">沟通中的非语言信号（占信息传递的70%）</p>
+              <p class="text-sm text-gray-600 mb-3">米勒在书中强调，沟通不仅仅是语言，非语言信号往往比语言更有说服力。心理学家梅拉宾的研究发现，在情感交流中，语言内容只占7%，语调占38%，面部表情和肢体语言占55%。</p>
+              <div class="grid md:grid-cols-4 gap-4 text-sm text-gray-600">
+                <div class="text-center">
+                  <div class="text-2xl mb-2">&#128064;</div>
+                  <p class="font-bold">眼神接触</p>
+                  <p class="text-xs">持续的眼神接触表示关注和兴趣。回避眼神可能表示心虚或不适。</p>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl mb-2">&#129306;</div>
+                  <p class="font-bold">身体姿态</p>
+                  <p class="text-xs">面向对方表示开放，背对表示封闭。交叉双臂可能表示防御。</p>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl mb-2">&#129331;</div>
+                  <p class="font-bold">面部表情</p>
+                  <p class="text-xs">微笑、皱眉、眼神变化传达情绪。微表情往往泄露真实感受。</p>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl mb-2">&#128066;</div>
+                  <p class="font-bold">语调语速</p>
+                  <p class="text-xs">语调升高可能表示紧张或愤怒。语速加快可能表示焦虑。</p>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>自我表露（Self-Disclosure）：</strong>米勒在书中用大量篇幅讨论了自我表露的重要性。自我表露是指向他人透露关于自己的个人信息。研究发现，适度的自我表露是建立亲密关系的关键——当你向对方敞开心扉时，对方也更愿意向你敞开心扉。</p>
+              <p class="text-sm text-gray-600">但米勒也提醒，自我表露需要循序渐进。在关系初期过度表露可能会让对方感到压力甚至反感。理想的自我表露模式是互惠的——你透露一点，对方透露一点，逐步加深。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第6章 相互依赖 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">06</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">相互依赖</h3>
+              <p class="text-gray-500 text-sm mt-1">关系的经济学：收益、成本与承诺</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <p class="text-gray-600">相互依赖理论（Interdependence Theory）是理解亲密关系的核心框架，由心理学家凯利（Kelley）和蒂博（Thibaut）提出。米勒在书中用这一理论解释了为什么人们会留在不满意的关系中，以及为什么人们会离开满意的关系。</p>
+            <div class="bg-primary/5 rounded-xl p-6 text-center">
+              <div class="font-serif text-2xl text-primary font-bold mb-2">结果 = 收益 - 成本</div>
+              <p class="text-sm text-gray-600">但人不会只满足于有盈余，还会和期望以及替代选择比较</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-4 text-sm">
+              <div class="bg-soft rounded-xl p-5">
+                <div class="font-bold text-gray-800 mb-2 text-lg">比较水平 (CL)</div>
+                <p class="text-gray-600 mb-2">我期望得到什么</p>
+                <p class="text-xs text-gray-500">CL 基于你过去的经验。如果你之前的关系都很糟糕，你的 CL 会很低，容易对当前关系感到满意。如果你之前的关系都很美好，你的 CL 会很高，可能对当前关系感到失望。米勒指出，CL 是主观的，同样质量的关系，对不同的人来说满意度可能完全不同。</p>
+              </div>
+              <div class="bg-soft rounded-xl p-5">
+                <div class="font-bold text-gray-800 mb-2 text-lg">替代比较水平 (CLalt)</div>
+                <p class="text-gray-600 mb-2">离开能找到更好的吗</p>
+                <p class="text-xs text-gray-500">CLalt 取决于你的替代选择。如果你有很多追求者，或者你的事业很成功，你的 CLalt 会很高，离开关系的意愿也会更强。如果你觉得自己找不到更好的，你会更倾向于维持现状。米勒强调，CLalt 不仅包括其他潜在伴侣，还包括单身生活的质量。</p>
+              </div>
+              <div class="bg-soft rounded-xl p-5">
+                <div class="font-bold text-gray-800 mb-2 text-lg">投资 (Investment)</div>
+                <p class="text-gray-600 mb-2">已经投入了这么多</p>
+                <p class="text-xs text-gray-500">投资包括时间、精力、金钱、情感、共同记忆、社交圈等。投资越多，离开的成本越高。这就是为什么人们常常难以离开糟糕的关系——沉没成本效应。米勒区分了直接投资（如共同财产）和间接投资（如共同朋友、共享身份）。</p>
+              </div>
+            </div>
+            <div class="highlight-box rounded-xl p-5">
+              <p class="text-sm font-bold text-gray-800 mb-2">关系的四种状态</p>
+              <div class="grid md:grid-cols-2 gap-4 text-sm text-gray-600">
+                <div>
+                  <p class="font-bold text-green-700 mb-1">幸福稳定型</p>
+                  <p>结果大于CL 且 结果大于CLalt。你对关系满意，也没有更好的替代选择。这是最理想的状态。米勒指出，大多数长期幸福的婚姻都属于这一类型。</p>
+                </div>
+                <div>
+                  <p class="font-bold text-yellow-700 mb-1">幸福不稳定型</p>
+                  <p>结果大于CL 但 结果小于CLalt。你对关系满意，但知道有更好的选择。这种状态看似幸福，实则脆弱。一旦遇到更好的替代选择，关系就可能破裂。</p>
+                </div>
+                <div>
+                  <p class="font-bold text-orange-700 mb-1">痛苦稳定型</p>
+                  <p>结果小于CL 但 结果大于CLalt。你对关系不满意，但觉得离开会更糟。很多人困在这种状态里，因为投资太多、替代选择太少。米勒称这种状态为依赖型承诺。</p>
+                </div>
+                <div>
+                  <p class="font-bold text-red-700 mb-1">痛苦不稳定型</p>
+                  <p>结果小于CL 且 结果小于CLalt。你对关系不满意，而且知道有更好的选择。这种状态最可能走向分手。米勒指出，这是关系中最危险的状态，需要立即采取行动。</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-soft rounded-xl p-5">
+              <p class="text-sm font-bold text-gray-800 mb-3">承诺的三角理论（斯滕伯格）</p>
+              <p class="text-sm text-gray-600 mb-3">心理学家斯滕伯格（Sternberg）提出，爱情由三个成分组成：激情（Passion）、亲密（Intimacy）和承诺（Commitment）。完美的爱情是三者俱全，称为完美之爱（Consummate Love）。米勒在书中详细讨论了这七个组合：</p>
+              <div class="grid md:grid-cols-3 gap-4 text-sm text-gray-600">
+                <div class="text-center p-3 bg-white rounded-lg">
+                  <div class="font-bold text-gray-600 mb-1">喜欢</div>
+                  <p class="text-xs">只有亲密（如好朋友）</p>
+                </div>
+                <div class="text-center p-3 bg-white rounded-lg">
+                  <div class="font-bold text-red-600 mb-1">迷恋</div>
+                  <p class="text-xs">只有激情（如一见钟情）</p>
+                </div>
+                <div class="text-center p-3 bg-white rounded-lg">
+                  <div class="font-bold text-gray-600 mb-1">空洞之爱</div>
+                  <p class="text-xs">只有承诺（如包办婚姻）</p>
+                </div>
+                <div class="text-center p-3 bg-white rounded-lg">
+                  <div class="font-bold text-pink-600 mb-1">浪漫之爱</div>
+                  <p class="text-xs">亲密+激情</p>
+                </div>
+                <div class="text-center p-3 bg-white rounded-lg">
+                  <div class="font-bold text-blue-600 mb-1">伴侣之爱</div>
+                  <p class="text-xs">亲密+承诺</p>
+                </div>
+                <div class="text-center p-3 bg-white rounded-lg">
+                  <div class="font-bold text-purple-600 mb-1">愚昧之爱</div>
+                  <p class="text-xs">激情+承诺</p>
+                </div>
+                <div class="text-center p-3 bg-white rounded-lg md:col-span-3">
+                  <div class="font-bold text-primary mb-1">完美之爱</div>
+                  <p class="text-xs">亲密+激情+承诺（理想但难以持久维持）</p>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>投资模型（Investment Model）：</strong>米勒在书中详细介绍了鲁斯巴尔特（Rusbult）的投资模型，这是相互依赖理论的扩展。该模型认为，承诺由三个因素决定：满意度（结果 vs CL）、替代质量（CLalt）和投资规模。这个模型解释了为什么人们会留在不满意的关系中——因为投资太多、替代选择太少。</p>
+              <p class="text-sm text-gray-600">米勒特别指出，投资模型不仅适用于爱情关系，也适用于友谊、工作关系等所有人际关系。理解这个模型，可以帮助你更理性地评估自己的关系状态。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第7章 冲突 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">07</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">冲突</h3>
+              <p class="text-gray-500 text-sm mt-1">冲突不可避免，但处理方式决定关系存亡</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">冲突的常见来源</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>1. 批评：</strong>对伴侣的行为或性格表达不满。米勒指出，批评是冲突最常见的触发点，但批评的方式决定了冲突是升级还是化解。</p>
+                    <p><strong>2. 无理要求：</strong>要求伴侣做超出能力或意愿的事。例如，要求伴侣完全放弃自己的爱好来陪伴你。</p>
+                    <p><strong>3. 拒绝：</strong>主动或被动地拒绝伴侣的期望。例如，伴侣希望你参加家庭聚会，但你拒绝了。</p>
+                    <p><strong>4. 累积的烦恼：</strong>小事反复发生，积少成多。米勒强调，很多重大冲突实际上是由一系列未被解决的小问题积累而成的。</p>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">冲突的三种类型</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>特定冲突：</strong>针对具体事件的争论，如谁洗碗、去哪里度假。这种冲突最容易解决，因为焦点明确。</p>
+                    <p><strong>角色冲突：</strong>关于双方在关系中角色的分歧，如谁应该赚钱、谁应该照顾家庭。这种冲突涉及价值观和期望，解决难度中等。</p>
+                    <p><strong>性格冲突：</strong>关于对方人格特质的根本不满，如你太自私、你太懒惰。这种冲突最难解决，因为它攻击的是对方的核心自我。米勒建议，尽量避免将具体事件上升到性格层面。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="highlight-box rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">冲突的解决策略：哪种最有效？</p>
+                  <div class="space-y-3 text-sm text-gray-600">
+                    <div class="flex items-start gap-2">
+                      <span class="w-2 h-2 rounded-full bg-green-500 mt-1.5 shrink-0"></span>
+                      <div>
+                        <p class="font-bold">voice（表达）：</p>
+                        <p>主动、建设性地讨论问题，寻求解决方案。这是最健康的策略，与关系满意度正相关。米勒的研究发现，使用 voice 策略的伴侣，关系满意度显著高于使用其他策略的伴侣。</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-2">
+                      <span class="w-2 h-2 rounded-full bg-yellow-500 mt-1.5 shrink-0"></span>
+                      <div>
+                        <p class="font-bold">loyalty（忠诚）：</p>
+                        <p>被动等待，希望问题自行解决。短期可行，长期会积累怨恨。米勒指出，忠诚策略在问题较小时有效，但如果问题持续存在，忠诚会变成忽视。</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-2">
+                      <span class="w-2 h-2 rounded-full bg-orange-500 mt-1.5 shrink-0"></span>
+                      <div>
+                        <p class="font-bold">neglect（忽视）：</p>
+                        <p>被动地让关系恶化，如冷战、减少投入。这是破坏性策略。米勒强调，忽视是关系中最危险的策略，因为它让问题在沉默中发酵。</p>
+                      </div>
+                    </div>
+                    <div class="flex items-start gap-2">
+                      <span class="w-2 h-2 rounded-full bg-red-500 mt-1.5 shrink-0"></span>
+                      <div>
+                        <p class="font-bold">exit（退出）：</p>
+                        <p>主动结束关系或威胁分手。这是最具破坏性的策略。米勒指出，频繁使用退出策略会严重损害关系的稳定性。</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bg-primary/5 rounded-xl p-5">
+              <p class="text-sm font-bold text-primary mb-3">冲突后的修复：关系重建的关键步骤</p>
+              <div class="grid md:grid-cols-4 gap-4 text-sm text-gray-600">
+                <div class="text-center">
+                  <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-2 text-primary font-bold">1</div>
+                  <p class="font-bold">冷却期</p>
+                  <p class="text-xs">给双方时间平复情绪，避免在愤怒时说话。米勒建议，当心率超过100次/分钟时，应该暂停讨论，因为此时大脑的前额叶皮层（负责理性思考）功能会下降。</p>
+                </div>
+                <div class="text-center">
+                  <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-2 text-primary font-bold">2</div>
+                  <p class="font-bold">主动示好</p>
+                  <p class="text-xs">一方主动释放和解信号，如道歉、拥抱、开玩笑。米勒的研究发现，主动示好是冲突修复中最关键的步骤，它能打破冷战的僵局。</p>
+                </div>
+                <div class="text-center">
+                  <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-2 text-primary font-bold">3</div>
+                  <p class="font-bold">复盘讨论</p>
+                  <p class="text-xs">在情绪平复后，理性讨论冲突的原因和解决方案。米勒强调，复盘不是为了追究责任，而是为了理解彼此的需求和找到共同的解决方案。</p>
+                </div>
+                <div class="text-center">
+                  <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-2 text-primary font-bold">4</div>
+                  <p class="font-bold">达成共识</p>
+                  <p class="text-xs">制定具体的行动计划，避免同样的冲突反复发生。米勒建议，共识应该是具体的、可操作的，而不是模糊的、原则性的。</p>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>冲突的频率与关系质量：</strong>米勒在书中澄清了一个常见误区：冲突频率高不等于关系差。事实上，完全不冲突的关系可能更危险——因为问题被压抑而非解决。研究发现，适度冲突的关系，如果冲突方式健康，其长期满意度可能高于从不冲突的关系。</p>
+              <p class="text-sm text-gray-600">关键在于冲突是否以建设性的方式解决。米勒引用了一项长达10年的追踪研究：冲突解决能力比冲突频率更能预测关系的长期稳定性。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第8章 友谊与爱情 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">08</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">友谊与爱情</h3>
+              <p class="text-gray-500 text-sm mt-1">从朋友到恋人：友谊是爱情的基石</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">友谊的三大支柱</p>
+                  <div class="space-y-3 text-sm text-gray-600">
+                    <div>
+                      <p class="font-bold">尊重</p>
+                      <p>尊重对方的人格、选择和边界。尊重意味着不试图控制对方，接受对方和自己的差异。米勒指出，尊重是友谊中最基本但也最容易被忽视的成分。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold">信任</p>
+                      <p>相信对方不会故意伤害自己，相信对方会在需要时提供支持。信任是友谊的基石，没有信任就没有真正的友谊。米勒强调，信任的建立需要时间，但破坏只需要一次背叛。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold">乐趣</p>
+                      <p>共同享受活动，分享欢笑和愉悦的时刻。研究发现，共同享受乐趣是预测友谊持久度的最强指标。米勒指出，很多友谊的破裂不是因为冲突，而是因为乐趣的消失。</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">友谊的六个维度</p>
+                  <div class="space-y-1 text-sm text-gray-600">
+                    <p>1. 自愿性：友谊是自愿的，不像家庭关系那样有义务</p>
+                    <p>2. 平等性：友谊中的双方地位相对平等</p>
+                    <p>3. 互惠性：友谊需要双方的投入和回报</p>
+                    <p>4. 情感性：友谊包含情感支持和亲密</p>
+                    <p>5. 共享性：友谊包含共同的活动和兴趣</p>
+                    <p>6. 持续性：友谊需要持续的维护</p>
+                  </div>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="highlight-box rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">从友谊到爱情：两种路径</p>
+                  <div class="space-y-3 text-sm text-gray-600">
+                    <div>
+                      <p class="font-bold text-primary mb-1">路径一：一见钟情（Passionate Love）</p>
+                      <p>强烈的身体吸引和浪漫激情。通常在关系初期最强烈，但研究表明，这种激情平均只能维持6-30个月。之后要么转化为陪伴之爱，要么关系走向终结。米勒指出，一见钟情的爱情虽然浪漫，但稳定性较差。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold text-primary mb-1">路径二：日久生情（Companionate Love）</p>
+                      <p>基于深厚的友谊、相互尊重和共同经历。这种爱情的发展较慢，但通常更持久、更稳定。研究发现，基于友谊的爱情关系，离婚率比基于激情的爱情关系低约30%。米勒强调，最好的爱情往往建立在深厚的友谊之上。</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">爱情三角理论的七种组合</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>喜欢：</strong>只有亲密（如好朋友）</p>
+                    <p><strong>迷恋：</strong>只有激情（如一见钟情）</p>
+                    <p><strong>空洞之爱：</strong>只有承诺（如包办婚姻）</p>
+                    <p><strong>浪漫之爱：</strong>亲密+激情</p>
+                    <p><strong>伴侣之爱：</strong>亲密+承诺</p>
+                    <p><strong>愚昧之爱：</strong>激情+承诺</p>
+                    <p><strong>完美之爱：</strong>亲密+激情+承诺</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>友谊的维护：</strong>米勒在书中讨论了友谊如何维持。研究发现，友谊的质量取决于三个因素：接触频率、支持互惠和冲突处理。接触频率是最基础的——即使是最深厚的友谊，如果长期不联系，也会逐渐淡化。米勒建议，维护友谊需要主动投入，如定期聚会、主动关心对方的生活、在对方需要时提供支持。</p>
+              <p class="text-sm text-gray-600">此外，米勒还讨论了异性友谊的特殊性。研究发现，异性友谊中常常存在潜在的性吸引力，但这并不一定会破坏友谊。关键在于双方是否能够坦诚地处理这种吸引力，并设定清晰的边界。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <!-- 第9章 性爱 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">09</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">性爱</h3>
+              <p class="text-gray-500 text-sm mt-1">性在亲密关系中扮演什么角色？欲望与亲密如何平衡？</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <p class="text-gray-600">米勒在书中用整整一章讨论性爱，因为性是亲密关系中最重要但也最容易被误解的维度之一。性不仅是生理需求，更是情感连接的重要方式。</p>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">性的双重功能</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>繁殖功能：</strong>从进化角度看，性的根本目的是繁衍后代。但这并不意味着现代人的性行为仅仅为了繁殖。</p>
+                    <p><strong>关系功能：</strong>对大多数人来说，性更重要的功能是维持和增强亲密关系。米勒引用研究发现，性满意度与关系满意度高度相关（相关系数约0.60）。</p>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">性态度的个体差异</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>社会性取向（Sociosexuality）：</strong>指个体对没有情感承诺的性行为的接受程度。社会性取向高的人在性方面更开放，社会性取向低的人需要情感连接才能享受性。</p>
+                    <p><strong>依恋类型与性：</strong>焦虑型依恋者倾向于用性来获取亲密感和确认；回避型依恋者可能将性与情感分离；安全型依恋者能够在性和情感之间找到平衡。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="highlight-box rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">性满意度的预测因素</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>1. 关系满意度：</strong>对关系整体满意的人，性满意度也更高。米勒指出，关系质量是性质量的基础。</p>
+                    <p><strong>2. 沟通：</strong>能够坦诚讨论性需求和偏好的伴侣，性满意度显著更高。米勒强调，性沟通是很多伴侣的短板。</p>
+                    <p><strong>3. 频率：</strong>性频率与满意度有关，但存在递减效应——从每月一次增加到每周一次，满意度提升很大；但从每周一次增加到每天一次，提升有限。</p>
+                    <p><strong>4. 多样性：</strong>尝试新的性活动和情境，能够维持性兴趣。米勒引用研究发现，性多样性是预测长期性满意度的独立因素。</p>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">性欲差异：关系中最常见的性问题</p>
+                  <p class="text-sm text-gray-600">米勒指出，伴侣之间的性欲差异是关系中最常见的性问题之一。通常（但并非总是）男性的性欲高于女性，但这种差异在很大程度上是社会化和激素共同作用的结果。</p>
+                  <p class="text-sm text-gray-600 mt-2">解决性欲差异的关键是妥协和沟通：找到双方都能接受的频率，理解对方的性需求背后的情感需求（如渴望连接、渴望被需要），而不是简单地拒绝或勉强接受。</p>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>性爱的情感意义：</strong>米勒在书中强调，对大多数人来说，性最重要的功能不是生理快感，而是情感连接。性行为中的亲密行为（如拥抱、亲吻、眼神交流）往往比性行为本身更能增强关系满意度。研究发现，性行为后的温存（Pillow Talk）是预测关系满意度的重要因素——那些在床上多聊一会儿的伴侣，关系更稳定。</p>
+            </div>
+            <div class="bg-primary/5 rounded-xl p-5">
+              <p class="text-sm font-bold text-primary mb-2">提升性满意度的实用建议</p>
+              <div class="grid md:grid-cols-4 gap-4 text-sm text-gray-600">
+                <div><p class="font-bold">坦诚沟通</p><p class="text-xs">告诉对方你喜欢什么、不喜欢什么</p></div>
+                <div><p class="font-bold">关注前戏</p><p class="text-xs">女性通常需要更长的前戏时间</p></div>
+                <div><p class="font-bold">保持新奇</p><p class="text-xs">尝试新的时间、地点、方式</p></div>
+                <div><p class="font-bold">情感连接</p><p class="text-xs">性行为前后的亲密交流很重要</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第10章 压力与紧张 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">10</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">压力与紧张</h3>
+              <p class="text-gray-500 text-sm mt-1">外部压力如何侵蚀亲密关系？如何应对？</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <p class="text-gray-600">米勒在书中强调，亲密关系不仅受到伴侣互动的影响，还受到外部压力的深刻影响。理解这些压力源，是维护关系的重要一步。</p>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">外部压力源</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>1. 工作压力：</strong>工作时间长、工作压力大的人，关系满意度往往较低。米勒引用研究发现，每天工作超过10小时的人，离婚率显著高于工作8小时的人。</p>
+                    <p><strong>2. 经济压力：</strong>经济困难是关系冲突的主要触发点之一。米勒指出，经济压力不仅影响关系质量，还会通过增加冲突频率和降低沟通质量来破坏关系。</p>
+                    <p><strong>3. 家庭压力：</strong>与原生家庭的关系（如婆媳关系、岳父岳母关系）常常是夫妻冲突的来源。米勒的研究发现，与配偶家庭关系差的人，婚姻满意度显著较低。</p>
+                    <p><strong>4. 育儿压力：</strong>孩子的出生通常会带来关系满意度的下降（称为"育儿低谷"）。米勒引用研究发现，第一个孩子出生后，夫妻的关系满意度平均下降约40%。</p>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">压力对关系的影响机制</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>情绪溢出（Spillover）：</strong>外部压力产生的负面情绪会溢出到关系中。例如，工作中受气后，回家对伴侣发脾气。米勒指出，这种情绪溢出是压力破坏关系的主要机制。</p>
+                    <p><strong>资源耗竭：</strong>应对外部压力会消耗心理资源，导致伴侣没有精力维护关系。米勒的研究发现，压力大的人对伴侣的积极行为反应更少，对消极行为反应更强烈。</p>
+                    <p><strong>沟通恶化：</strong>压力下的人更容易使用批评、防御等破坏性沟通方式。米勒强调，压力不仅增加冲突频率，还降低冲突解决能力。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="highlight-box rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">应对压力的三种策略</p>
+                  <div class="space-y-3 text-sm text-gray-600">
+                    <div>
+                      <p class="font-bold text-primary mb-1">1. 共同应对（Common Coping）</p>
+                      <p>将压力视为共同的问题，一起寻找解决方案。这是最健康的策略。米勒的研究发现，共同应对的伴侣，关系满意度更高，压力对关系的负面影响更小。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold text-primary mb-1">2. 独立应对（Independent Coping）</p>
+                      <p>各自处理自己的压力，不向对方求助。这种策略在短期内可行，但长期会削弱关系的连接感。米勒指出，独立应对的伴侣可能感到孤独和不被支持。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold text-primary mb-1">3. 交叉应对（Crossover Coping）</p>
+                      <p>一方帮助另一方应对压力。这种策略在适度时有益，但如果一方长期承担另一方的压力，可能导致倦怠和 resentment。米勒建议，交叉应对应该是互惠的，而非单向的。</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">压力缓冲假说（Stress-Buffering Hypothesis）</p>
+                  <p class="text-sm text-gray-600">米勒在书中讨论了这一重要理论：良好的亲密关系可以缓冲外部压力的负面影响。也就是说，当你有一个支持性的伴侣时，外部压力对你的心理和身体健康的影响会减小。</p>
+                  <p class="text-sm text-gray-600 mt-2">研究发现，面对同样的工作压力，有支持性伴侣的人皮质醇水平更低，血压更稳定，睡眠质量更好。米勒强调，亲密关系不仅是幸福的来源，也是健康的保护因素。</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-primary/5 rounded-xl p-5">
+              <p class="text-sm font-bold text-primary mb-2">应对外部压力的实用建议</p>
+              <div class="grid md:grid-cols-4 gap-4 text-sm text-gray-600">
+                <div><p class="font-bold">建立边界</p><p class="text-xs">不要把工作中的情绪带回家</p></div>
+                <div><p class="font-bold">定期减压</p><p class="text-xs">一起运动、冥想或做放松活动</p></div>
+                <div><p class="font-bold">寻求支持</p><p class="text-xs">向对方倾诉压力，不要独自承担</p></div>
+                <div><p class="font-bold">调整期望</p><p class="text-xs">压力大时适当降低对关系的要求</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第11章 权力与暴力 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">11</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">权力与暴力</h3>
+              <p class="text-gray-500 text-sm mt-1">关系中的权力动态如何运作？亲密暴力为何发生？</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <p class="text-gray-600">米勒在书中严肃地讨论了权力和暴力这两个敏感话题，因为它们是亲密关系中最具破坏性的因素。理解权力动态和暴力的根源，对于预防和干预至关重要。</p>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">关系中的权力来源</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>1. 资源控制：</strong>掌握更多资源（金钱、社会地位、信息）的一方通常拥有更大的权力。米勒指出，经济依赖是权力不平等的主要来源。</p>
+                    <p><strong>2. 替代选择：</strong>有更多替代选择的一方拥有更大的权力。如果一方知道自己离开这段关系能找到更好的，TA在关系中的话语权就更大。</p>
+                    <p><strong>3. 投资差异：</strong>投资较少的一方通常拥有更大的权力。米勒解释说，因为投资少的一方离开的成本更低，所以更有谈判筹码。</p>
+                    <p><strong>4. 情感依赖：</strong>情感依赖较少的一方拥有更大的权力。米勒的研究发现，在大多数关系中，情感依赖是不对称的——一方比另一方更依赖。</p>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">权力的表现形式</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>直接权力：</strong>明确的要求和命令。例如：你必须这样做，否则我就离开你。</p>
+                    <p><strong>间接权力：</strong>通过暗示、 guilt-trip 或情感操控来影响对方。例如：如果你真的爱我，你就会这样做。</p>
+                    <p><strong>信息权力：</strong>控制信息的流动。例如：隐瞒重要信息，或选择性透露信息以影响对方的决策。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="highlight-box rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">亲密暴力的类型</p>
+                  <div class="space-y-3 text-sm text-gray-600">
+                    <div>
+                      <p class="font-bold text-red-600 mb-1">躯体暴力（Physical Violence）</p>
+                      <p>包括推搡、殴打、掐脖子、使用武器等。米勒引用数据显示，约25%的女性和15%的男性在一生中经历过亲密伴侣的躯体暴力。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold text-orange-600 mb-1">心理暴力（Psychological Violence）</p>
+                      <p>包括侮辱、威胁、恐吓、孤立、经济控制等。米勒指出，心理暴力的发生率比躯体暴力更高，且同样具有破坏性。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold text-purple-600 mb-1">性暴力（Sexual Violence）</p>
+                      <p>包括强迫性行为、性胁迫、在对方不同意的情况下进行性行为等。米勒强调，即使在婚姻关系中，未经同意的性行为也是暴力。</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">暴力的根源</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>1. 依恋类型：</strong>恐惧型依恋者最可能发生暴力行为，因为他们的情绪调节能力最弱。焦虑型和回避型的组合（追逐-逃避模式）也容易升级为暴力。</p>
+                    <p><strong>2. 童年经历：</strong>目睹或经历家庭暴力的儿童，成年后成为施暴者或受害者的风险显著增加。米勒指出，这种代际传递是暴力最难根除的原因之一。</p>
+                    <p><strong>3. 社会文化因素：</strong>传统性别角色观念、对暴力的容忍度、酒精和药物滥用等社会文化因素，都会增加暴力的发生率。</p>
+                    <p><strong>4. 压力与挫折：</strong>外部压力（如失业、经济困难）会增加暴力风险。米勒的研究发现，经济衰退期间，亲密暴力的报案率显著上升。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>暴力的循环：</strong>米勒在书中描述了亲密暴力的典型循环模式：1) 紧张积累期：压力逐渐积累，施暴者情绪越来越不稳定；2) 暴力爆发期：暴力事件发生；3) 蜜月期：施暴者道歉、求原谅、承诺改变；4) 平静期：关系暂时恢复平静，直到下一次循环开始。这个循环会让受害者陷入一种虚假的希望——相信对方真的会改变，从而难以离开。</p>
+            </div>
+            <div class="bg-red-50 rounded-xl p-5 border border-red-100">
+              <p class="text-sm font-bold text-red-700 mb-2">如果你或你认识的人正在经历亲密暴力</p>
+              <div class="grid md:grid-cols-3 gap-4 text-sm text-gray-600">
+                <div><p class="font-bold">寻求帮助</p><p class="text-xs">联系家暴热线、心理咨询师或信任的朋友</p></div>
+                <div><p class="font-bold">制定安全计划</p><p class="text-xs">准备好紧急联系人、资金和必需品</p></div>
+                <div><p class="font-bold">记住：暴力不是你的错</p><p class="text-xs">施暴者要为自己的行为负责</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第12章 维持关系 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">12</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">维持关系</h3>
+              <p class="text-gray-500 text-sm mt-1">如何让爱情保鲜？关系维持的日常策略</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <p class="text-gray-600">米勒在书中强调，建立关系只是第一步，维持关系才是更大的挑战。他系统总结了关系维持的策略，这些策略基于大量的实证研究。</p>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">关系维持的五大策略</p>
+                  <div class="space-y-3 text-sm text-gray-600">
+                    <div>
+                      <p class="font-bold">1. 积极性（Positivity）</p>
+                      <p>保持乐观、幽默和善意。米勒的研究发现，积极情绪是预测关系持久度的最强因素之一。小小的善意行为（如赞美、微笑、帮忙）能够积累大量的情感资本。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold">2. 开放性（Openness）</p>
+                      <p>坦诚地讨论关系、分享感受、自我表露。米勒强调，开放性是维持亲密感的关键。长期不交流的伴侣会逐渐变得陌生。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold">3. 保证（Assurance）</p>
+                      <p>通过言语和行为表达对关系的承诺。例如：我爱你、我会一直在你身边、我们计划未来。米勒指出，保证是缓解焦虑型依恋者不安的最有效方式。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold">4. 社交网络共享（Social Network Sharing）</p>
+                      <p>与共同的朋友交往，融入对方的社交圈。米勒的研究发现，共享社交网络能够增强关系的稳定性，因为共同朋友提供了社会支持和关系合法性。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold">5. 共同任务（Shared Tasks）</p>
+                      <p>分担家务、共同完成项目、一起解决问题。米勒指出，共同任务不仅是功能性的，更是关系性的——通过合作，伴侣感受到我们是团队。</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="highlight-box rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">关系仪式（Rituals）的力量</p>
+                  <p class="text-sm text-gray-600 mb-2">米勒在书中特别强调了关系仪式的重要性。仪式是重复的、有意义的行为，它们为关系提供结构和意义。研究发现，有固定仪式的伴侣，关系满意度更高。</p>
+                  <div class="space-y-1 text-sm text-gray-600">
+                    <p>• 早安吻和晚安吻</p>
+                    <p>• 每周一次的约会夜</p>
+                    <p>• 每年一次的纪念日旅行</p>
+                    <p>• 每天睡前的10分钟聊天</p>
+                    <p>• 每周一次的共同做饭</p>
+                  </div>
+                  <p class="text-sm text-gray-600 mt-2">米勒强调，仪式不需要复杂或昂贵，关键在于重复性和意义感。这些仪式成为关系的锚点，在生活的风浪中提供稳定感。</p>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">应对关系倦怠</p>
+                  <p class="text-sm text-gray-600">长期关系中常见的倦怠感（Boredom）是关系满意度的主要杀手。米勒引用研究发现，关系倦怠通常在婚后3-5年达到高峰。</p>
+                  <p class="text-sm text-gray-600 mt-2">应对倦怠的策略：1) 尝试新的共同活动；2) 改变日常惯例；3) 创造惊喜；4) 回顾关系的美好时光；5) 重新发现对方的优点。米勒强调，倦怠不是关系结束的信号，而是关系需要更新的信号。</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-primary/5 rounded-xl p-5">
+              <p class="text-sm font-bold text-primary mb-2">关系维持的日常清单</p>
+              <div class="grid md:grid-cols-5 gap-4 text-sm text-gray-600">
+                <div class="text-center"><div class="text-2xl mb-1">&#128521;</div><p class="font-bold">每天</p><p class="text-xs">一个拥抱、一句赞美</p></div>
+                <div class="text-center"><div class="text-2xl mb-1">&#128172;</div><p class="font-bold">每周</p><p class="text-xs">一次深度对话、一次约会</p></div>
+                <div class="text-center"><div class="text-2xl mb-1">&#128150;</div><p class="font-bold">每月</p><p class="text-xs">一次浪漫惊喜、一次关系回顾</p></div>
+                <div class="text-center"><div class="text-2xl mb-1">&#127881;</div><p class="font-bold">每季</p><p class="text-xs">一次短途旅行、一个新体验</p></div>
+                <div class="text-center"><div class="text-2xl mb-1">&#127775;</div><p class="font-bold">每年</p><p class="text-xs">一次长途旅行、一个共同目标</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第13章 修复关系 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">13</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">修复关系</h3>
+              <p class="text-gray-500 text-sm mt-1">当关系出现问题时，如何修复？何时该放手？</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <p class="text-gray-600">米勒在书中不仅讨论了如何建立和维持关系，还讨论了如何修复已经受损的关系，以及何时应该放手。这些内容是本书中最实用也最困难的部分。</p>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">关系修复的四个阶段</p>
+                  <div class="space-y-3 text-sm text-gray-600">
+                    <div>
+                      <p class="font-bold">1. 承认问题</p>
+                      <p>双方都必须承认关系存在问题。米勒指出，这是最难的一步，因为很多人宁愿否认问题，也不愿面对痛苦。如果只有一方承认问题，修复几乎不可能。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold">2. 表达歉意</p>
+                      <p>真诚的道歉是修复关系的关键。米勒区分了四种道歉：表达遗憾（对不起）、承担责任（这是我的错）、提出补偿（我能做什么来弥补）、承诺改变（我会努力不再犯）。最有效的道歉包含所有四个成分。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold">3. 重建信任</p>
+                      <p>信任一旦破裂，需要大量一致的积极行为来修复。米勒强调，重建信任没有捷径，只能通过持续的、可预测的良好行为来积累。背叛者需要接受对方的怀疑和不信任，直到时间证明改变是真实的。</p>
+                    </div>
+                    <div>
+                      <p class="font-bold">4. 共同前进</p>
+                      <p>制定新的关系规则，避免重蹈覆辙。米勒建议，修复后的关系需要新的仪式和规则，以标志关系的重生。</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="highlight-box rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">背叛的修复：最难的关系创伤</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>背叛的类型：</strong>米勒将背叛分为多种类型：性背叛（出轨）、情感背叛（爱上别人）、谎言（隐瞒重要信息）、破坏承诺（违背重要约定）。不同类型的背叛，修复难度不同。</p>
+                    <p><strong>修复的可能性：</strong>研究发现，约70%的夫妻在经历出轨后选择留在关系中，但只有30%能够真正修复关系。米勒指出，修复的关键在于：背叛者是否真诚悔改、被背叛者是否愿意原谅、双方是否愿意投入大量时间和精力。</p>
+                    <p><strong>原谅不是忘记：</strong>米勒强调，原谅不等于忘记或接受。原谅是选择不再让过去的伤害控制现在的关系，但并不意味着忽视问题的严重性。</p>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">何时应该放手？</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p>米勒在书中坦诚地讨论了何时应该结束关系。他提出了几个信号：</p>
+                    <p><strong>1. 持续的不幸福：</strong>如果关系长期让你感到痛苦，且看不到改善的希望，放手可能是更好的选择。</p>
+                    <p><strong>2. 核心价值的冲突：</strong>如果你们在核心价值观（如是否要孩子、宗教信仰、生活方式）上存在不可调和的分歧，关系很难长久。</p>
+                    <p><strong>3. 暴力或虐待：</strong>任何形式的暴力或虐待都是不可接受的。米勒强烈建议，遭受暴力的受害者应该离开。</p>
+                    <p><strong>4. 缺乏成长：</strong>如果关系阻碍了你的个人成长，让你变得更糟而非更好，那么这段关系可能不值得维持。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>关系咨询：</strong>米勒在书中介绍了关系咨询（Couples Therapy）的作用。研究表明，接受关系咨询的伴侣，约70%的关系满意度有所提升。但米勒也指出，咨询的效果取决于：1) 双方是否都愿意改变；2) 咨询师的专业水平；3) 问题的严重程度。对于已经严重受损的关系，咨询可能只能帮助双方和平分手，而非修复关系。</p>
+            </div>
+            <div class="bg-primary/5 rounded-xl p-5">
+              <p class="text-sm font-bold text-primary mb-2">修复关系的实用步骤</p>
+              <div class="grid md:grid-cols-4 gap-4 text-sm text-gray-600">
+                <div><p class="font-bold">寻求专业帮助</p><p class="text-xs">关系咨询师可以提供中立的视角和专业的工具</p></div>
+                <div><p class="font-bold">设定具体目标</p><p class="text-xs">不要笼统地说我们要变好，而是设定具体的、可衡量的目标</p></div>
+                <div><p class="font-bold">给彼此时间</p><p class="text-xs">修复需要时间，不要期望一夜之间恢复如初</p></div>
+                <div><p class="font-bold">接受可能的结果</p><p class="text-xs">修复可能成功，也可能失败。接受不确定性是修复过程的一部分</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第14章 亲密关系与个体幸福 -->
+      <div class="chapter-tag bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-all cursor-pointer border border-gray-100 reveal" onclick="toggleChapter(this)">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary font-bold text-lg shrink-0">14</div>
+            <div>
+              <h3 class="font-serif text-xl font-bold text-gray-800">亲密关系与个体幸福</h3>
+              <p class="text-gray-500 text-sm mt-1">亲密关系如何影响我们的身心健康？单身也能幸福吗？</p>
+            </div>
+          </div>
+          <svg class="w-6 h-6 text-gray-400 transition-transform chapter-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </div>
+        <div class="chapter-content hidden mt-6 pt-6 border-t border-gray-100">
+          <div class="space-y-6">
+            <p class="text-gray-600">在最后一章，米勒将亲密关系的研究成果与个体幸福联系起来，回答了读者最关心的问题：亲密关系真的能让我们更幸福吗？单身的人注定不幸福吗？</p>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-4">
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">亲密关系对身心健康的影响</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p><strong>心理健康：</strong>有支持性亲密关系的人，抑郁和焦虑的发生率显著较低。米勒引用元分析发现，社会支持是预测心理健康的最强保护因素之一。</p>
+                    <p><strong>身体健康：</strong>有稳定伴侣的人，免疫系统更强，心血管疾病风险更低，寿命更长。米勒引用研究发现，婚姻状况是预测寿命的独立因素——已婚者平均比未婚者寿命长约7年。</p>
+                    <p><strong>压力应对：</strong>有伴侣支持的人，面对压力时皮质醇水平更低，恢复更快。米勒指出，伴侣的支持不仅提供情感安慰，还提供实际帮助（如分担责任、提供建议）。</p>
+                    <p><strong>健康行为：</strong>有伴侣的人更可能保持健康行为（如规律饮食、适度运动、定期体检），因为伴侣会监督和激励。</p>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">单身也能幸福吗？</p>
+                  <p class="text-sm text-gray-600">米勒在书中明确回答了这个问题：是的，单身的人也可以很幸福。他引用研究发现，单身者的幸福度与已婚者相当，前提是单身者有其他满足归属需求的关系（如深厚的友谊、亲密的亲情）。</p>
+                  <p class="text-sm text-gray-600 mt-2">米勒指出，真正影响幸福的是关系质量，而非关系状态。一段糟糕的亲密关系，比没有亲密关系更损害幸福。因此，与其为了摆脱单身而进入一段低质量的关系，不如先建立高质量的单身生活。</p>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="highlight-box rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">亲密关系与幸福的关系：质量 > 数量</p>
+                  <div class="space-y-2 text-sm text-gray-600">
+                    <p>米勒在书中反复强调一个核心观点：关系的质量比数量更重要。一个人可以有很多朋友，但如果这些关系都是表面的，那么幸福感不会很高。相反，一个人可能只有几个亲密的朋友，但如果这些关系是深度的、支持性的，那么幸福感可以很高。</p>
+                    <p>同样，在婚姻关系中，婚姻的形式（如是否结婚、是否同居）对幸福的影响，远小于婚姻的质量。米勒引用研究发现，同居伴侣和已婚伴侣的幸福度差异很小，关键在于关系的满意度。</p>
+                  </div>
+                </div>
+                <div class="bg-soft rounded-xl p-5">
+                  <p class="font-bold text-gray-800 mb-3">幸福的悖论：期望值管理</p>
+                  <p class="text-sm text-gray-600">米勒在书中讨论了一个有趣的悖论：人们对亲密关系的期望越高，关系满意度反而可能越低。这是因为高期望增加了失望的可能性。</p>
+                  <p class="text-sm text-gray-600 mt-2">米勒的建议是：保持现实的期望。不要期望伴侣完美无缺，不要期望关系永远充满激情，不要期望伴侣能够满足你的所有需求。接受关系的不完美，是获得关系幸福的关键。</p>
+                </div>
+              </div>
+            </div>
+            <div class="quote-box rounded-xl p-5">
+              <p class="text-sm text-gray-600 mb-2"><strong>米勒的总结：</strong>在书的结尾，米勒总结道：亲密关系是人类经验中最复杂、最丰富、最具挑战性的部分。它既能带来最深的幸福，也能带来最深的痛苦。理解亲密关系的科学，不是为了操纵关系，而是为了更好地理解自己和他人，从而做出更明智的选择。</p>
+              <p class="text-sm text-gray-600">米勒最后强调，亲密关系的研究不是提供一种标准答案，而是提供一种思考框架。每段关系都是独特的，每个人都需要根据自己的情况，找到适合自己的关系模式。科学的目的是帮助我们更好地理解关系，而不是取代我们自己的判断和感受。</p>
+            </div>
+            <div class="bg-primary/5 rounded-xl p-5">
+              <p class="text-sm font-bold text-primary mb-2">提升关系幸福感的终极建议</p>
+              <div class="grid md:grid-cols-4 gap-4 text-sm text-gray-600">
+                <div><p class="font-bold">选择对的人</p><p class="text-xs">相似性、价值观匹配、依恋类型兼容</p></div>
+                <div><p class="font-bold">经营关系</p><p class="text-xs">积极互动、有效沟通、定期维护</p></div>
+                <div><p class="font-bold">接受不完美</p><p class="text-xs">没有完美的关系，只有不断成长的关系</p></div>
+                <div><p class="font-bold">保持独立</p><p class="text-xs">健康的依赖，而非失去自我的依附</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+<div class="text-center py-8 reveal">
+        <p class="text-gray-500 mb-4">以上为《亲密关系》第8版全部14章深度解读。</p>
+        <div class="inline-flex items-center gap-2 px-6 py-3 bg-primary/10 rounded-full text-primary text-sm font-medium">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          完整版共 14 章，建议阅读原著获取全部内容
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="insights" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14 reveal">
+      <span class="inline-block px-4 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium mb-4">即学即用</span>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold text-primary mb-4">书中金句与行动指南</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">将书中的理论转化为日常可操作的行动，让知识真正改变你的生活。</p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-gradient-to-br from-primary/5 to-primary/10 rounded-2xl p-6 card-hover reveal">
+        <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        </div>
+        <h3 class="font-bold text-gray-800 mb-2">关于爱情</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-3">浪漫的爱情之所以会随着时间消退，不是因为时间本身，而是因为熟悉感、可预测性和神秘感消失。</p>
+        <div class="bg-white/60 rounded-lg p-3">
+          <p class="text-xs text-primary font-medium mb-1">行动指南</p>
+          <p class="text-xs text-gray-600">定期创造新鲜感：每月尝试一个新的约会活动，每年去一个从未去过的地方旅行，偶尔给对方写一封手写信。</p>
+        </div>
+      </div>
+      <div class="bg-gradient-to-br from-accent/5 to-accent/10 rounded-2xl p-6 card-hover reveal">
+        <div class="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+        </div>
+        <h3 class="font-bold text-gray-800 mb-2">关于沟通</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-3">伴侣之间最常见的错误，是假设对方知道自己的想法和感受。mind-reading 是关系杀手。</p>
+        <div class="bg-white/60 rounded-lg p-3">
+          <p class="text-xs text-accent font-medium mb-1">行动指南</p>
+          <p class="text-xs text-gray-600">每天花10分钟进行关系检查：今天有什么开心的事？有什么不开心的事？有什么需要对方知道的？</p>
+        </div>
+      </div>
+      <div class="bg-gradient-to-br from-primary/5 to-primary/10 rounded-2xl p-6 card-hover reveal">
+        <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="font-bold text-gray-800 mb-2">关于冲突</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-3">冲突本身不会破坏关系，处理冲突的方式才会。幸福的伴侣也会吵架，只是他们更善于修复。</p>
+        <div class="bg-white/60 rounded-lg p-3">
+          <p class="text-xs text-primary font-medium mb-1">行动指南</p>
+          <p class="text-xs text-gray-600">设立冲突规则：不翻旧账、不人身攻击、不冷战超过24小时、冲突后必须道歉或和解。</p>
+        </div>
+      </div>
+      <div class="bg-gradient-to-br from-accent/5 to-accent/10 rounded-2xl p-6 card-hover reveal">
+        <div class="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+        </div>
+        <h3 class="font-bold text-gray-800 mb-2">关于友谊</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-3">最好的爱情，往往建立在深厚的友谊之上。尊重、信任和乐趣，是友谊的三大支柱。</p>
+        <div class="bg-white/60 rounded-lg p-3">
+          <p class="text-xs text-accent font-medium mb-1">行动指南</p>
+          <p class="text-xs text-gray-600">把伴侣当作最好的朋友来相处：分享日常趣事、一起尝试新爱好、在对方面前做真实的自己。</p>
+        </div>
+      </div>
+      <div class="bg-gradient-to-br from-primary/5 to-primary/10 rounded-2xl p-6 card-hover reveal">
+        <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h3 class="font-bold text-gray-800 mb-2">关于信任</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-3">信任不是盲目的，而是基于对方过去行为的理性预期。信任一旦破裂，需要大量一致的积极行为来修复。</p>
+        <div class="bg-white/60 rounded-lg p-3">
+          <p class="text-xs text-primary font-medium mb-1">行动指南</p>
+          <p class="text-xs text-gray-600">小事也要守信：准时赴约、说到做到、主动报备。积累信任资本，才能在重大时刻获得对方的信任。</p>
+        </div>
+      </div>
+      <div class="bg-gradient-to-br from-accent/5 to-accent/10 rounded-2xl p-6 card-hover reveal">
+        <div class="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <h3 class="font-bold text-gray-800 mb-2">关于激情</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-3">激情之爱平均持续 6-30 个月。之后要么转化为陪伴之爱，要么关系走向终结。接受激情的自然消退，是成熟的表现。</p>
+        <div class="bg-white/60 rounded-lg p-3">
+          <p class="text-xs text-accent font-medium mb-1">行动指南</p>
+          <p class="text-xs text-gray-600">培养共同目标：一起存钱买房、一起健身减肥、一起学习新技能。共同目标能创造新的连接感和意义感。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="test" class="py-20 bg-gradient-to-b from-warm to-white">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="text-center mb-12 reveal">
+      <span class="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">互动工具</span>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold text-primary mb-4">你的依恋类型是？</h2>
+      <p class="text-gray-600">回答以下 6 个简单问题，快速了解你的情感模式。这个简版测试基于成人依恋量表（ECR）的核心维度设计。</p>
+    </div>
+    <div id="quiz-container" class="bg-white rounded-3xl shadow-lg shadow-primary/5 p-8 md:p-12 border border-gray-100 reveal">
+      <div id="quiz-questions">
+        <div class="mb-8">
+          <div class="flex justify-between text-sm text-gray-500 mb-2">
+            <span>问题 <span id="current-q">1</span> / 6</span>
+            <span id="progress-text">16%</span>
+          </div>
+          <div class="w-full bg-gray-100 rounded-full h-2">
+            <div id="progress-bar" class="bg-primary h-2 rounded-full transition-all duration-500" style="width: 16%"></div>
+          </div>
+        </div>
+        <h3 id="question-text" class="font-serif text-xl font-bold text-gray-800 mb-6">当伴侣一整天没有主动联系你时，你通常会？</h3>
+        <div id="options" class="space-y-3">
+          <button onclick="answer(0)" class="w-full text-left p-4 rounded-xl border-2 border-gray-100 hover:border-primary hover:bg-primary/5 transition-all">
+            <span class="text-gray-700">A. 有点担心，但相信TA在忙，不打扰</span>
+          </button>
+          <button onclick="answer(1)" class="w-full text-left p-4 rounded-xl border-2 border-gray-100 hover:border-primary hover:bg-primary/5 transition-all">
+            <span class="text-gray-700">B. 很焦虑，忍不住发消息问在干嘛</span>
+          </button>
+          <button onclick="answer(2)" class="w-full text-left p-4 rounded-xl border-2 border-gray-100 hover:border-primary hover:bg-primary/5 transition-all">
+            <span class="text-gray-700">C. 正好清净，享受自己的空间</span>
+          </button>
+          <button onclick="answer(3)" class="w-full text-left p-4 rounded-xl border-2 border-gray-100 hover:border-primary hover:bg-primary/5 transition-all">
+            <span class="text-gray-700">D. 既想联系又怕打扰，内心很矛盾</span>
+          </button>
+        </div>
+      </div>
+      <div id="quiz-result" class="hidden text-center">
+        <div class="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-6">
+          <svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-gray-800 mb-2">测试完成！</h3>
+        <p class="text-gray-600 mb-8">你的主要依恋类型倾向是：</p>
+        <div id="result-card" class="rounded-2xl p-8 mb-8 text-left">
+          <div class="flex items-center gap-4 mb-4">
+            <div id="result-icon" class="w-16 h-16 rounded-full flex items-center justify-center text-3xl"></div>
+            <div>
+              <h4 id="result-title" class="font-serif text-2xl font-bold"></h4>
+              <p id="result-subtitle" class="text-sm"></p>
+            </div>
+          </div>
+          <p id="result-desc" class="text-gray-700 leading-relaxed"></p>
+        </div>
+        <div class="flex gap-4 justify-center flex-wrap">
+          <button onclick="resetQuiz()" class="px-6 py-3 border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all">
+            重新测试
+          </button>
+          <button onclick="document.getElementById('attachment').scrollIntoView({behavior:'smooth'})" class="px-6 py-3 bg-primary text-white rounded-full font-medium hover:bg-primary/90 transition-all">
+            查看详细解读
+          </button>
+        </div>
+      </div>
+    </div>
+    <p class="text-center text-sm text-gray-400 mt-6">注：简版测试仅供参考，准确判断建议阅读原著完整量表或咨询专业人士。</p>
+  </div>
+</section>
+
+<footer class="bg-primary text-white py-16">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid md:grid-cols-3 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white font-serif font-bold">亲</div>
+          <span class="font-serif text-xl font-semibold">亲密关系</span>
+        </div>
+        <p class="text-white/70 text-sm leading-relaxed">罗兰·米勒《亲密关系》第8版深度解读网页。科学理解爱，理性经营关系。本书是心理学、社会学、传播学等专业的经典教材，也是普通读者改善亲密关系的实用指南。</p>
+      </div>
+      <div>
+        <h4 class="font-bold mb-4">推荐阅读路径</h4>
+        <ul class="space-y-2 text-sm text-white/70">
+          <li>1. 先测依恋类型（本章）</li>
+          <li>2. 重点阅读第3、5、6、7章</li>
+          <li>3. 结合生活案例理解</li>
+          <li>4. 与伴侣一起探讨</li>
+          <li>5. 定期回顾和练习</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold mb-4">相关推荐</h4>
+        <ul class="space-y-2 text-sm text-white/70">
+          <li>《非暴力沟通》— 马歇尔·卢森堡</li>
+          <li>《爱的五种语言》— 盖瑞·查普曼</li>
+          <li>《依恋》— 约翰·鲍尔比</li>
+          <li>《幸福的婚姻》— 约翰·戈特曼</li>
+          <li>《情绪急救》— 盖伊·温奇</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/20 pt-8 text-center text-sm text-white/50">
+      <p>本网页为学习交流用途，内容基于罗兰·米勒《亲密关系》第8版整理。</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+var observer = new IntersectionObserver(function(entries) {
+  entries.forEach(function(entry) {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.reveal').forEach(function(el) {
+  observer.observe(el);
+});
+
+function toggleDetail(type) {
+  var detail = document.getElementById(type + '-detail');
+  var arrow = document.getElementById(type + '-arrow');
+  detail.classList.toggle('active');
+  if (detail.classList.contains('active')) {
+    arrow.style.transform = 'rotate(180deg)';
+  } else {
+    arrow.style.transform = '';
+  }
+}
+
+function toggleChapter(el) {
+  var content = el.querySelector('.chapter-content');
+  var icon = el.querySelector('.chapter-icon');
+  var isHidden = content.classList.contains('hidden');
+
+  document.querySelectorAll('.chapter-content').forEach(function(c) {
+    c.classList.add('hidden');
+  });
+  document.querySelectorAll('.chapter-icon').forEach(function(i) {
+    i.style.transform = '';
+  });
+
+  if (isHidden) {
+    content.classList.remove('hidden');
+    icon.style.transform = 'rotate(180deg)';
+  }
+}
+
+var questions = [
+  {
+    text: "当伴侣一整天没有主动联系你时，你通常会？",
+    options: [
+      "A. 有点担心，但相信TA在忙，不打扰",
+      "B. 很焦虑，忍不住发消息问在干嘛",
+      "C. 正好清净，享受自己的空间",
+      "D. 既想联系又怕打扰，内心很矛盾"
+    ]
+  },
+  {
+    text: "当和伴侣发生争吵时，你的第一反应是？",
+    options: [
+      "A. 冷静下来，尝试理解对方的立场",
+      "B. 害怕被抛弃，急着和好或过度道歉",
+      "C. 不想吵，回避或沉默",
+      "D. 情绪崩溃，不知道该怎么办"
+    ]
+  },
+  {
+    text: "对于伴侣的个人空间和隐私，你的态度是？",
+    options: [
+      "A. 尊重边界，信任对方",
+      "B. 总想知道TA在做什么，容易吃醋",
+      "C. 希望彼此保持独立，不要太多干涉",
+      "D. 想靠近又怕太近，很纠结"
+    ]
+  },
+  {
+    text: "当伴侣对你说需要一点空间时，你会？",
+    options: [
+      "A. 理解并给TA空间，不担心",
+      "B. 恐慌，觉得TA是不是不爱我了",
+      "C. 松了一口气，正好我也需要",
+      "D. 受伤但不敢表现出来"
+    ]
+  },
+  {
+    text: "在关系中，你更倾向于？",
+    options: [
+      "A. 既能依赖对方，也能独立",
+      "B. 非常依赖对方，害怕独处",
+      "C. 保持独立，不太依赖",
+      "D. 想依赖但怕受伤，所以保持距离"
+    ]
+  },
+  {
+    text: "当伴侣情绪低落时，你会？",
+    options: [
+      "A. 陪伴倾听，给予支持",
+      "B. 很紧张，担心是自己做错了什么",
+      "C. 给TA空间自己处理",
+      "D. 想帮忙但不知道怎么做，很无力"
+    ]
+  }
+];
+
+var results = {
+  secure: {
+    title: "安全型依恋",
+    subtitle: "信任与平衡的情感模式",
+    color: "green",
+    bg: "bg-green-50",
+    icon: "&#128522;",
+    desc: "你在关系中表现出良好的平衡感。既能享受亲密，也能保持独立。你信任伴侣，也信任自己。冲突时你倾向于解决问题而非逃避。这是最健康的依恋模式。继续保持你的自我觉察，你也可以帮助伴侣建立更多安全感。"
+  },
+  anxious: {
+    title: "焦虑型依恋",
+    subtitle: "渴望亲密，害怕失去",
+    color: "orange",
+    bg: "bg-orange-50",
+    icon: "&#128552;",
+    desc: "你对关系投入很深，但容易因为害怕被抛弃而焦虑。你需要大量的确认和回应。建议：1) 学会自我安抚，不要把所有情感需求都压在伴侣身上；2) 培养独立兴趣爱好；3) 直接表达需求，而非作或试探；4) 选择安全型伴侣会更适合你的成长。"
+  },
+  avoidant: {
+    title: "回避型依恋",
+    subtitle: "重视独立，回避亲密",
+    color: "blue",
+    bg: "bg-blue-50",
+    icon: "&#128524;",
+    desc: "你重视独立和个人空间，太亲密会让你感到窒息。你习惯自己消化情绪，不太愿意依赖他人。建议：1) 认识到依赖不等于软弱；2) 小步尝试向信任的人表达脆弱；3) 区分健康亲密和失去自我；4) 给伴侣一些情感回应，哪怕只是简单的我在。"
+  },
+  fearful: {
+    title: "恐惧型依恋",
+    subtitle: "既渴望又害怕的矛盾模式",
+    color: "purple",
+    bg: "bg-purple-50",
+    icon: "&#128565;",
+    desc: "你内心非常矛盾：渴望被爱，又害怕被伤害。这种拉扯让你和伴侣都很累。建议：1) 先建立自我安全感，再进入深度关系；2) 考虑寻求专业心理咨询；3) 学习情绪调节技巧；4) 避免在情绪波动时做重大关系决定。"
+  }
+};
+
+var currentQuestion = 0;
+var scores = { secure: 0, anxious: 0, avoidant: 0, fearful: 0 };
+
+function answer(option) {
+  var types = ['secure', 'anxious', 'avoidant', 'fearful'];
+  scores[types[option]]++;
+
+  currentQuestion++;
+  if (currentQuestion < questions.length) {
+    updateQuestion();
+  } else {
+    showResult();
+  }
+}
+
+function updateQuestion() {
+  var q = questions[currentQuestion];
+  document.getElementById('current-q').textContent = currentQuestion + 1;
+  document.getElementById('progress-text').textContent = Math.round((currentQuestion + 1) / 6 * 100) + '%';
+  document.getElementById('progress-bar').style.width = Math.round((currentQuestion + 1) / 6 * 100) + '%';
+  document.getElementById('question-text').textContent = q.text;
+
+  var optionsDiv = document.getElementById('options');
+  optionsDiv.innerHTML = '';
+  q.options.forEach(function(opt, idx) {
+    var btn = document.createElement('button');
+    btn.className = 'w-full text-left p-4 rounded-xl border-2 border-gray-100 hover:border-primary hover:bg-primary/5 transition-all';
+    btn.onclick = function() { answer(idx); };
+    btn.innerHTML = '<span class="text-gray-700">' + opt + '</span>';
+    optionsDiv.appendChild(btn);
+  });
+}
+
+function showResult() {
+  document.getElementById('quiz-questions').classList.add('hidden');
+  document.getElementById('quiz-result').classList.remove('hidden');
+
+  var maxScore = 0;
+  var resultType = 'secure';
+  for (var type in scores) {
+    if (scores[type] > maxScore) {
+      maxScore = scores[type];
+      resultType = type;
+    }
+  }
+
+  var result = results[resultType];
+  var card = document.getElementById('result-card');
+  card.className = 'rounded-2xl p-8 mb-8 text-left ' + result.bg;
+
+  document.getElementById('result-icon').innerHTML = result.icon;
+  document.getElementById('result-icon').className = 'w-16 h-16 rounded-full flex items-center justify-center text-3xl bg-' + result.color + '-100';
+  document.getElementById('result-title').textContent = result.title;
+  document.getElementById('result-title').className = 'font-serif text-2xl font-bold text-' + result.color + '-700';
+  document.getElementById('result-subtitle').textContent = result.subtitle;
+  document.getElementById('result-subtitle').className = 'text-sm text-' + result.color + '-600';
+  document.getElementById('result-desc').textContent = result.desc;
+}
+
+function resetQuiz() {
+  currentQuestion = 0;
+  scores = { secure: 0, anxious: 0, avoidant: 0, fearful: 0 };
+  document.getElementById('quiz-questions').classList.remove('hidden');
+  document.getElementById('quiz-result').classList.add('hidden');
+  updateQuestion();
+}
+</script>
+</body>
+</html>
